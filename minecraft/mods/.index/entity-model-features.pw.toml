@@ -1,0 +1,21 @@
+filename = 'entity_model_features-3.3.15-26.2-neoforge.jar'
+name = '[EMF] Entity Model Features'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.3.15-neoforge-26.2'
+
+[download]
+hash = '329f4b8b8d03c69ca6d41acc2c322ecb1569871867942c9b7172ddca2af6a860600ff6f0e59a614e889fb0d13d05e006d4e840732726a345506d92c2b7cb7cfb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4I1XuqiY/versions/qR5A6Onk/entity_model_features-3.3.15-26.2-neoforge.jar'
+
+[update.modrinth]
+mod-id = '4I1XuqiY'
+version = 'qR5A6Onk'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BVzZfTc1'
+type = 'REQUIRED'

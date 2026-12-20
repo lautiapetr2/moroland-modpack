@@ -1,0 +1,30 @@
+filename = 'BetterNether-26.2.13.jar'
+name = 'BetterNether: New Dawn'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2.13'
+
+[download]
+hash = 'c5b4f12e57fd1b7ec69f695956ed5ef2c596c698968af921f8d850e429f5bad7ebd381f5cc61639d65c96742e4f611f0207427e9058363a508fbb965cb9cce59'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fxX3RlL5/versions/6T2hsDGT/BetterNether-26.2.13.jar'
+
+[update.modrinth]
+mod-id = 'fxX3RlL5'
+version = '6T2hsDGT'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R8uGDQpB'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'HZmhgdJk'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7bdKEtKC'
+type = 'REQUIRED'

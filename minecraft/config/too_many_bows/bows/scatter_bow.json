@@ -1,0 +1,9 @@
+{
+  "pellet_count": 8,
+  "pellet_damage_fallback": 2.0,
+  "ranged_damage_divisor": 11.0,
+  "horizontal_spread_degrees": 20.0,
+  "vertical_spread_degrees": 10.0,
+  "projectile_velocity": 3.0,
+  "crit_bonus_multiplier": 1.5
+}

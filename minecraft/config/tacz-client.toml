@@ -1,0 +1,308 @@
+[key]
+	#True if you want to hold the right mouse button to aim
+	HoldToAim = true
+	#True if you want to hold the crawl button to crawl
+	HoldToCrawl = true
+	#Try to reload automatically when the gun is empty
+	AutoReload = false
+
+[render]
+	#Whether or not apply fadeout effect on the laser beam. Close this may improve laser performance under some shaders.
+	EnableLaserFadeOut = true
+	#How far to display the lod model, 0 means always display
+	# Default: 0
+	# Range: > 0
+	GunLodRenderDistance = 0
+	#The existence time of bullet hole particles, in tick
+	# Default: 400
+	# Range: > 0
+	BulletHoleParticleLife = 400
+	#The threshold for fading out when rendering bullet hole particles
+	# Default: 0.98
+	# Range: 0.0 ~ 1.0
+	BulletHoleParticleFadeThreshold = 0.98
+	#The crosshair when holding a gun
+	#Allowed Values: EMPTY, DOT_1, CIRCLE_1, CIRCLE_2, CIRCLE_3, CROSS_1, CROSS_2, CROSS_3, CROSS_4, CROSS_5, CROSS_6, LINE_1, LINE_2, LINE_3, SQUARE_1, SQUARE_2, SQUARE_3, SQUARE_4, SQUARE_5, SQUARE_6, TRIDENT_1, TRIDENT_2
+	CrosshairType = "DOT_1"
+	#The starting position of the hit marker
+	# Default: 4.0
+	# Range: -1024.0 ~ 1024.0
+	HitMarketStartPosition = 4.0
+	#Whether or not to display the head shot's hitbox
+	HeadShotDebugHitbox = false
+	#Whether to clip scope bodies, reticles and viewmodel effects using the 26.2 off-screen ocular mask.
+	ScopeMaskEnable = true
+	#Which Iris shader programs receive the TACZ scope-mask clip branch.
+	#HAND_ONLY (default): hand/gun programs only; terrain and world programs remain byte-identical to stock Iris.
+	#ALL: legacy behaviour (every program, with a conflict-free texture unit).
+	#OFF: never inject (scope clipping is disabled under shader packs).
+	#Takes effect when the shader pipeline is rebuilt; reload or toggle the shader pack.
+	#Allowed Values: HAND_ONLY, ALL, OFF
+	IrisScopeMaskInjection = "HAND_ONLY"
+	#Debug: draw the off-screen ocular mask at the top-left corner.
+	ScopeMaskDebug = false
+	#Fill the convex hull of the ocular projection; fixes sparse/sliver ocular geometry. Set false to use the raw ocular geometry as an instant fallback.
+	ScopeMaskHullFill = true
+	#Draw the physical ocular_ring unclipped while aiming, matching upstream stencil-ALWAYS semantics.
+	ScopeOcularRingFix = true
+	#Do not clip the scope body for red-dot/low-power sight channels, matching upstream renderSight.
+	ScopeSightClipFix = true
+	#Whether or not to display the gun's HUD
+	GunHUDEnable = true
+	#Whether or not to display the kill amount
+	KillAmountEnable = true
+	#The duration of the kill amount, in second
+	# Default: 3.0
+	# Range: 0.0 ~ 1.7976931348623157E308
+	KillAmountDurationSecond = 3.0
+	#The farthest render distance of the target, including minecarts type
+	# Default: 128
+	# Range: > 0
+	TargetRenderDistance = 128
+	#Whether or not to render first person bullet trail
+	FirstPersonBulletTracerEnable = true
+	#Disable the interact hud text in center of the screen
+	DisableInteractHudText = false
+	#Whether or not to automatically select the gun smith table's held item filter when opening it with a gun, attachment or ammo in main hand
+	AutoSelectGunSmithTableFilter = true
+	#Max time the damage counter will reset
+	# Default: 2000
+	# Range: > 10
+	DamageCounterResetTime = 2000
+	#Disable the fov effect from the movement speed attribute while holding a gun
+	DisableMovementAttributeFov = true
+	#Enable the display of the TACZ ID in the tooltip when Advanced Tooltip is enabled
+	EnableTaczIdInTooltip = true
+	#Enable translucent while render block entity or not. Enable this option will result in ADDITIONAL PERFORMANCE OVERHEAD.
+	EnableBlockEntityTranslucent = false
+	#Magnify only INSIDE the scope lens instead of zooming the whole screen
+	#(picture-in-picture). The view around the scope tube stays at 1x.
+	#Implemented by reprojecting a copy of the already-rendered frame, so it costs
+	#one fullscreen copy and stays compatible with terrain renderer replacements.
+	#Tradeoff: the lens magnifies a centre crop of the frame, so high-power scopes
+	#(6x and up) look noticeably softer than the surrounding view.
+	#Requires ScopeMaskEnable and is skipped while a shader pack is active. Default off.
+	ScopePipEnable = false
+	#Skip the picture-in-picture work while the aiming progress is below this value
+	#(the ocular aperture is still nearly closed down there).
+	# Default: 0.05
+	# Range: 0.0 ~ 1.0
+	ScopePipMinAimingProgress = 0.05
+	#Only use picture-in-picture when the scope's CURRENT zoom level is at least
+	#this value; weaker optics fall back to the classic full-screen zoom.
+	#Low-power scopes (2x-3x) look fine with full-screen zoom and PIP costs a
+	#fullscreen copy every frame (or a full world re-render in rerender mode),
+	#so paying that price only for high-power optics is usually the better deal.
+	#Variable scopes are judged by the zoom level currently selected.
+	#1.0 = PIP for every scope (old behavior).
+	# Default: 4.0
+	# Range: 1.0 ~ 100.0
+	ScopePipMinMagnification = 4.0
+	#Sharpening applied to the scope image (0 = off). The lens magnifies a centre crop
+	#of the frame by exactly the scope's zoom factor, so high-power optics are soft;
+	#sharpening cannot invent detail but recovers a lot of apparent crispness.
+	#Strength is scaled by magnification, so low-power optics stay untouched.
+	# Default: 0.5
+	# Range: 0.0 ~ 1.0
+	ScopePipSharpness = 0.5
+	#How much of the scope's magnification the WORLD takes, instead of the lens.
+	#Trades the purity of PIP for real sharpness inside the lens.
+	#
+	#The lens magnifies a centre crop of the frame, so at Zx it only has 1/Z of the
+	#screen's pixels to work with -- that is the whole reason high-power optics look
+	#soft. Zoom factors multiply, so the split is:
+	#    world = Z^share      lens = Z^(1-share)      world * lens = Z always
+	#  0.0 = the lens does all the work; outside stays 1x (purest PIP, softest)
+	#  0.5 = split evenly; the lens image is built from sqrt(Z)x more real pixels
+	#  1.0 = the world does all the work (identical to turning PIP off)
+	#Ignored when ScopePipRerender is on -- that path already renders at native
+	#resolution, so zooming the world would cost image quality for nothing.
+	# Default: 0.0
+	# Range: 0.0 ~ 1.0
+	ScopePipWorldZoomShare = 0.0
+	#Allow the scope picture-in-picture to run while a shader pack is active.
+	#Off by default as a precaution, NOT because it is known to be broken: under a
+	#deferred shader pipeline the captured frame may not be fully shaded yet, and the
+	#composite writes raw colour before tonemapping, so the lens could look flat or
+	#blown out. Nothing can be corrupted by trying it - turn it on and look.
+	ScopePipAllowShaderPacks = false
+	#Draw the scope image by rendering the world a SECOND time with a narrow FOV,
+	#instead of reprojecting the already-rendered frame. The lens then has native
+	#resolution instead of being capped at screen resolution / zoom, which matters a
+	#lot for 6x-8x optics. Costs a full extra world render every frame.
+	#
+	#EXPERIMENTAL: it drives LevelRenderer#render twice per frame, so every third-party
+	#renderer's per-frame state (projection snapshot, chunk uniform upload gate, LOD
+	#viewport) has to be synced by hand. Default off.
+	ScopePipRerender = false
+	#Render resolution scale for the scope pass in rerender mode (1.0 = native).
+	#Default 0.75 (~56% pixels of full frame), greatly reducing the GPU cost of the
+	#scope view. Non-shader path only; under a shader pack the scope pass runs at 1.0
+	#
+	#SCOPE: only consumed by ScopePipRerender=true WITHOUT a shader pack.
+	# - Reprojection mode (ScopePipRerender=false) ignores it: the lens is a resample
+	#   of the already-rendered main frame; there is no second render to downscale.
+	# - Under shader packs it is forced to 1.0: Iris renders into its own buffers at
+	#   native size and our offscreen target is only a copy destination; shrinking it
+	#   saves nothing. Use ScopePipShadowScale / ScopePipRerenderInterval instead.
+	# Default: 0.75
+	# Range: 0.25 ~ 1.0
+	ScopePipResolutionScale = 0.75
+	#In rerender mode, actually render the scope world pass only every N frames and
+	#reuse the previous lens image in between. 1 = every frame (default).
+	#
+	#This is the lever that actually helps under shader packs: the half-rate cost
+	#there comes from running the whole Iris pipeline (shadow map, gbuffers,
+	#composites) twice per frame. Lowering the offscreen resolution cannot touch
+	#that, but rendering the scope pass every 2nd frame halves the extra cost.
+	#Trade-off: while turning the camera the lens content lags N-1 frames behind
+	#(barely noticeable at 2). The main view always runs at full frame rate.
+	#  1 = every frame (no saving)
+	#  2 = half the scope-pass cost, ~1 frame of lens lag
+	#  3-4 = bigger savings, visible lens stutter
+	# Default: 1
+	# Range: 1 ~ 4
+	ScopePipRerenderInterval = 1
+	#Shadow map resolution for the scope pass, as a fraction of the pack's own.
+	#Only used with ScopePipRerender + ScopePipIsolatePipeline + a shader pack.
+	#Iris renders shadows once per world render, so rendering the world twice draws
+	#the whole shadow map twice per frame. Cost scales with AREA, so 0.5 cuts that
+	#pass' shadow work to about a quarter. Rounded down to a power of two, minimum 256.
+	#Only the lens is affected; the main view keeps the pack's full shadow map.
+	#Takes effect when the scope pipeline is built, so restart or change dimension.
+	# Default: 0.5
+	# Range: 0.25 ~ 1.0
+	ScopePipShadowScale = 0.5
+	#Give the scope pass its own shader pipeline, so its temporal state cannot
+	#corrupt the main view. Only has any effect with ScopePipRerender on and a
+	#shader pack active.
+	#Costs an extra set of shader buffers and a one-time shader compile the first
+	#time you aim (pre-built in advance, so it does not stall the first ADS).
+	ScopePipIsolatePipeline = true
+	#[Diagnostics] Run the scope pass but skip the composite step. Splits the two
+	#possible causes of 'the magnified image leaks outside the lens'.
+	ScopePipDebugNoComposite = false
+	#[Diagnostics] Log how render targets resolve during the scope pass (first few
+	#frames only). Every attempt at diagnosing this statically guessed wrong.
+	ScopePipDebugTrace = false
+	#[Diagnostics] Paint everything the composite covers in solid magenta.
+	#Whole screen turning magenta = the composite is not constrained by the mask.
+	ScopePipDebugPaintLens = false
+
+[resource]
+	#Build heavy TACZ client assets such as models and animation state machines on demand.
+	#Inventory items are pre-warmed in the background when possible.
+	#If a render needs an asset before warmup finishes, the render thread will wait for it once.
+	EnableLazyClientAssetLoad = true
+
+[sound]
+	#Max active hit marker sounds for the same entity and sound id. 0 disables this limit.
+	# Default: 1
+	# Range: 0 ~ 128
+	HitSoundConcurrencyLimit = 1
+	#Max active normal gun sounds for the same entity and sound id. 0 disables this limit.
+	# Default: 2
+	# Range: 0 ~ 128
+	DefaultSoundConcurrencyLimit = 2
+	#Max active high-frequency gun sounds, such as shooting and animation keyframe sounds, for the same entity and sound id. 0 disables this limit.
+	# Default: 4
+	# Range: 0 ~ 128
+	HighFrequencySoundConcurrencyLimit = 4
+	#Use a non-relative entity-tracking world sound source for first-person animation keyframe sounds. This can improve compatibility with physical sound mods, but may introduce slight stereo drift while moving.
+	FirstPersonAnimationSoundTracking = false
+
+[Zoom]
+	#Screen distance coefficient for zoom, using MDV standard, default is MDV133
+	# Default: 1.33
+	# Range: 0.0 ~ 3.0
+	ScreenDistanceCoefficient = 1.33
+	#Zoom sensitivity is multiplied by this factor
+	# Default: 1.0
+	# Range: 0.0 ~ 2.0
+	ZoomSensitivityBaseMultiplier = 1.0
+
+[mesh_loader]
+	#Master switch for TacZ Mesh Loader poly_mesh rendering.
+	#Cube-only rendering is unaffected.
+	MeshEnable = true
+	#Whether to render poly_mesh during shadow passes.
+	#Default false: the cube body already provides shadow shapes,
+	#and skipping the shadow pass halves the per-frame vertex cost
+	#for high-poly guns under shader packs.
+	MeshPolyInShadow = false
+	#Maximum distance (blocks) to render poly_mesh in world contexts
+	#(other players, dropped items). 0 = unlimited.
+	#First-person view is always rendered in full.
+	# Default: 48.0
+	# Range: 0.0 ~ 1000000.0
+	MeshMaxRenderDistance = 48.0
+	#Whether to render poly_mesh in GUI/FIXED preview contexts.
+	MeshPolyInPreview = true
+	#Log poly_mesh statistics (bone/vertex counts) when models load.
+	MeshLogStats = true
+	#GPU static baking for FIRST-PERSON only: vertices stay in bone-local
+	#space in a resident VBO; each frame uploads O(bones) matrices instead of
+	#transforming every vertex on the CPU.
+	#World contexts have their own toggle below (MeshGpuWorld); GUI
+	#previews and translucent bones stay on the collector path so
+	#nothing can leak into the world pass (closed PRs' bug).
+	#Falls back to the collector path if the GPU pass fails.
+	MeshGpuBaking = true
+	#GPU static baking for WORLD contexts: third-person (other players),
+	#dropped items, item frames and display statues draw from
+	#the same resident VBOs, uploading O(bones) matrices per gun per frame
+	#instead of transforming every vertex on the CPU. This is what makes
+	#multiplayer with many high-poly mesh guns playable. Light is handled by
+	#a small per-light-level VBO cache (see MeshGpuLightCacheSize).
+	#Under shader packs world guns draw via the vanilla RenderType route
+	#(same mechanism as first-person). Requires MeshGpuBaking.
+	#Falls back to the collector path if the GPU pass fails.
+	MeshGpuWorld = true
+	#How many quantized light levels of baked world VBOs to keep per gun
+	#model (LRU). Upstream TML uses 8 unquantized levels; we quantize light
+	#to a coarse grid first, so even 4 covers nearly all scenes. Each cached
+	#level costs GPU memory proportional to the model's vertex count.
+	#First-person baking is unaffected (it keeps a single level).
+	# Default: 4
+	# Range: 1 ~ 16
+	MeshGpuLightCacheSize = 4
+	#How many world bakes may run in a single frame. Prevents evict-rebake
+	#thrash when a scene spans more light levels than the cache holds - guns
+	#beyond the budget fall back to the CPU path for that frame. Independent
+	#of MeshGpuLightCacheSize (cache size = GPU memory; budget = per-frame
+	#CPU/upload cost).
+	# Default: 4
+	# Range: 1 ~ 64
+	MeshGpuBakeBudgetPerFrame = 4
+	#Shader packs: force the RAW GPU pass (custom pipeline) instead of the
+	#default vanilla-RenderType route. The default route feeds the resident VBOs
+	#through RenderType.prepare()/drawFromBuffer with the ENTITY_CUTOUT pipeline,
+	#which Iris intercepts into its HAND program - gun body gets shader lighting.
+	#true = bypass the shader pipeline entirely (NO shader lighting on the gun;
+	#diagnostic fallback in case the default route misbehaves with some pack).
+	MeshGpuUnderShaders = false
+	#Vertex budget for poly_mesh in GUI/FIXED/HEAD. Icons above this
+	#budget render cube-only (or the pack's LOD model when present).
+	#0 = unlimited.
+	# Default: 65536
+	# Range: 0 ~ 10000000
+	MeshGuiMaxVertices = 65536
+	#Vertex budget for poly_mesh in third-person / dropped-item / frame
+	#contexts. Above this budget only cubes are drawn. 0 = unlimited.
+	#Within MeshWorldFullDetailDistance the budget is waived entirely.
+	# Default: 120000
+	# Range: 0 ~ 10000000
+	MeshWorldMaxVertices = 120000
+	#Within this distance (blocks), in-world poly_mesh (third-person,
+	#dropped items, item frames, display statues) always renders in full detail,
+	#ignoring the vertex budgets above. High-poly guns without a pack-provided
+	#LOD model would otherwise vanish to cube-only right in front of the player.
+	#Beyond this distance the budgets apply as usual. 0 = no exemption.
+	# Default: 16.0
+	# Range: 0.0 ~ 1024.0
+	MeshWorldFullDetailDistance = 16.0
+	#Soft warning threshold logged once per geo at load time.
+	#Does not change rendering; tells pack authors the model is too dense.
+	# Default: 120000
+	# Range: 0 ~ 10000000
+	MeshMaxModelVertices = 120000

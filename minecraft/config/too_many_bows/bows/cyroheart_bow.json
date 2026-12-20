@@ -1,0 +1,9 @@
+{
+  "base_damage": 8.0,
+  "ranged_damage_multiplier": 1.5,
+  "final_damage_multiplier": 1.0,
+  "direct_hit_slowness_duration_ticks": 60,
+  "direct_hit_slowness_amplifier": 4,
+  "freeze_block_on_entity_hit": true,
+  "freeze_block_when_landed": true
+}

@@ -1,0 +1,8 @@
+{
+  "base_damage": 5.0,
+  "direct_hit_poison_duration_ticks": 200,
+  "direct_hit_poison_amplifier": 1,
+  "poison_burst_radius": 4.0,
+  "aoe_poison_duration_ticks": 200,
+  "aoe_poison_amplifier": 1
+}

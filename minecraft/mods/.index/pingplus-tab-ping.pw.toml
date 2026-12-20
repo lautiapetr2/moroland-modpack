@@ -1,0 +1,22 @@
+filename = 'pingplus-neoforge-26.2-1.2.0.jar'
+name = 'PingPlus - Tab Ping'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'pingplus-neoforge-26.2-1.2.0.jar'
+
+[download]
+hash = 'cb6702ab035c97d77b35af8b2b816b9bf81d9eef'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9815752
+project-id = 1824411
+
+[[x-prismlauncher-dependencies]]
+addonId = '308702'
+type = 'OPTIONAL'

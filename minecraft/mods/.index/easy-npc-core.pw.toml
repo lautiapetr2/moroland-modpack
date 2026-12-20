@@ -1,0 +1,21 @@
+filename = 'easy_npc-neoforge-26.2-7.21.0.jar'
+name = 'Easy NPC: Core'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '7.21.0'
+
+[download]
+hash = '8c6161fefcb139aebbd0c1a9ce31fe9ad22c5568a0a9ff4814870e76a8d9ea92ae3647b0b164aa2bdb083cd58dc906ff779746707cf1473b11ae0e66981af5ee'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Epm6R3P2/versions/6kBJepqD/easy_npc-neoforge-26.2-7.21.0.jar'
+
+[update.modrinth]
+mod-id = 'Epm6R3P2'
+version = '6kBJepqD'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ngLoLP1P'
+type = 'OPTIONAL'

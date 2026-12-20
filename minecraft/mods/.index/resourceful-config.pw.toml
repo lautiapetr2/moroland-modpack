@@ -1,0 +1,18 @@
+filename = 'ResourcefulConfig-5.0.1.jar'
+name = 'Resourceful Config'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NeoForge] Resourceful Config 5.0.1'
+
+[download]
+hash = 'd618100f00c66039a99552a8c372332aaec1acaf'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9095591
+project-id = 714059

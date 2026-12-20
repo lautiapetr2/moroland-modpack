@@ -1,0 +1,42 @@
+filename = 'polymorph_plus-neoforge-1.6.0-26.2.0.jar'
+name = 'Polymorph+'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'polymorph_plus-neoforge-1.6.0+26.2.0'
+
+[download]
+hash = 'bf2f09b4f421f7d0d5732b6957e4ff52794c7776'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10180720
+project-id = 1586874
+
+[[x-prismlauncher-dependencies]]
+addonId = '1713754'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1520555'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1736823'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1492934'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1666854'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1520561'
+type = 'OPTIONAL'

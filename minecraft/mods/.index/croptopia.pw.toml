@@ -1,0 +1,22 @@
+filename = 'croptopia-neoforge-26.2-4.3.2.jar'
+name = 'Croptopia'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'croptopia-neoforge-26.2-4.3.2.jar'
+
+[download]
+hash = '23b373aed85c8379983afbc5c49814c28c077228'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8908615
+project-id = 415438
+
+[[x-prismlauncher-dependencies]]
+addonId = '885449'
+type = 'REQUIRED'

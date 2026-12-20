@@ -1,0 +1,19 @@
+filename = 'lithium-neoforge-0.25.3+mc26.2.jar'
+name = 'Lithium'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'mc26.2-0.25.3-neoforge'
+
+[download]
+hash = '56f5299bc84084f2112abf61ea58bad101a7495cc8a1db3df0963494bce096e474c0bde0975831c30ec15c5c977451a31f82de90a09b769c94df91dbcb9b9286'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/gvQqBUqZ/versions/J9CowDXK/lithium-neoforge-0.25.3%2Bmc26.2.jar'
+
+[update.modrinth]
+mod-id = 'gvQqBUqZ'
+version = 'J9CowDXK'

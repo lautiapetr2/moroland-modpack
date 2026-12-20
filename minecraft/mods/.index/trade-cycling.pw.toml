@@ -1,0 +1,22 @@
+filename = 'trade-cycling-neoforge-1.0.23+26.2.jar'
+name = 'Trade Cycling'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'neoforge-1.0.23+26.2'
+
+[download]
+hash = '6dda0ccecc498355714d739dcc6bad44b4db5fa812802157cae6727aee6a066d79987e8ac73c7e4a45fd2d46e7cc25cd7963b1f7c419ffc50fc6cfc49eda08d2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qpPoAL6m/versions/OtS3dCuM/trade-cycling-neoforge-1.0.23%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'qpPoAL6m'
+version = 'OtS3dCuM'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AhllI99f'
+type = 'OPTIONAL'

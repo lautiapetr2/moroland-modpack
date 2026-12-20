@@ -1,0 +1,2410 @@
+{
+  "format": 2,
+  "plugins": {
+    "ad_astra:jei": {
+      "className": "earth.terrarium.adastra.common.compat.jei.AdAstraJeiPlugin",
+      "source": "ad-astra-neoforge-26.2-1.16.24-adapted-0.185-public-external-assets.jar:3757105",
+      "recipeNanos": 54622671,
+      "verdict": "PROVEN",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {
+            "ad_astra:alloying": {
+              "count": 1,
+              "hash": 7790117016940670492
+            },
+            "ad_astra:compressing": {
+              "count": 10,
+              "hash": -6158994071198774904
+            },
+            "ad_astra:cryo_freezing": {
+              "count": 4,
+              "hash": 1640972409885701364
+            },
+            "ad_astra:nasa_workbench": {
+              "count": 4,
+              "hash": -5588803337627946255
+            },
+            "ad_astra:oxygen_loading": {
+              "count": 2,
+              "hash": -2332795606362074548
+            },
+            "ad_astra:refining": {
+              "count": 1,
+              "hash": -1166397803181037274
+            }
+          },
+          "handed": {
+            "ad_astra:alloying": 1,
+            "ad_astra:compressing": 10,
+            "ad_astra:cryo_freezing": 4,
+            "ad_astra:nasa_workbench": 4,
+            "ad_astra:oxygen_loading": 2,
+            "ad_astra:refining": 1
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "ad_astra:alloying": {
+              "count": 1,
+              "hash": 7790117016940670492
+            },
+            "ad_astra:compressing": {
+              "count": 10,
+              "hash": -6158994071198774904
+            },
+            "ad_astra:cryo_freezing": {
+              "count": 4,
+              "hash": 1640972409885701364
+            },
+            "ad_astra:nasa_workbench": {
+              "count": 4,
+              "hash": -5588803337627946255
+            },
+            "ad_astra:oxygen_loading": {
+              "count": 2,
+              "hash": -2332795606362074548
+            },
+            "ad_astra:refining": {
+              "count": 1,
+              "hash": -1166397803181037274
+            }
+          },
+          "handed": {
+            "ad_astra:alloying": 1,
+            "ad_astra:compressing": 10,
+            "ad_astra:cryo_freezing": 4,
+            "ad_astra:nasa_workbench": 4,
+            "ad_astra:oxygen_loading": 2,
+            "ad_astra:refining": 1
+          },
+          "plain": false,
+          "matched": false
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "ad_astra:alloying": {
+              "count": 1,
+              "hash": 7790117016940670492
+            },
+            "ad_astra:compressing": {
+              "count": 10,
+              "hash": -6158994071198774904
+            },
+            "ad_astra:cryo_freezing": {
+              "count": 4,
+              "hash": 1640972409885701364
+            },
+            "ad_astra:nasa_workbench": {
+              "count": 4,
+              "hash": -5588803337627946255
+            },
+            "ad_astra:oxygen_loading": {
+              "count": 2,
+              "hash": -2332795606362074548
+            },
+            "ad_astra:refining": {
+              "count": 1,
+              "hash": -1166397803181037274
+            }
+          },
+          "handed": {
+            "ad_astra:alloying": 1,
+            "ad_astra:compressing": 10,
+            "ad_astra:cryo_freezing": 4,
+            "ad_astra:nasa_workbench": 4,
+            "ad_astra:oxygen_loading": 2,
+            "ad_astra:refining": 1
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "ad_astra:alloying": {
+              "count": 1,
+              "hash": 7790117016940670492
+            },
+            "ad_astra:compressing": {
+              "count": 10,
+              "hash": -6158994071198774904
+            },
+            "ad_astra:cryo_freezing": {
+              "count": 4,
+              "hash": 1640972409885701364
+            },
+            "ad_astra:nasa_workbench": {
+              "count": 4,
+              "hash": -5588803337627946255
+            },
+            "ad_astra:oxygen_loading": {
+              "count": 2,
+              "hash": -2332795606362074548
+            },
+            "ad_astra:refining": {
+              "count": 1,
+              "hash": -1166397803181037274
+            }
+          },
+          "handed": {
+            "ad_astra:alloying": 1,
+            "ad_astra:compressing": 10,
+            "ad_astra:cryo_freezing": 4,
+            "ad_astra:nasa_workbench": 4,
+            "ad_astra:oxygen_loading": 2,
+            "ad_astra:refining": 1
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "ae2:core": {
+      "className": "appeng.client.integrations.jei.JEIPlugin",
+      "source": "appliedenergistics2-26.2.1-alpha.jar:8396211",
+      "recipeNanos": 103186733,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "ae2:attunement": {
+              "count": 8,
+              "hash": -9137530840886407325
+            },
+            "ae2:certus_growth": {
+              "count": 8,
+              "hash": -228680336344859239
+            },
+            "ae2:charger": {
+              "count": 3,
+              "hash": 6894858375338533720
+            },
+            "ae2:condenser": {
+              "count": 2,
+              "hash": 4111492701799687765
+            },
+            "ae2:entropy": {
+              "count": 10,
+              "hash": -6214529610466054607
+            },
+            "ae2:inscriber": {
+              "count": 15,
+              "hash": 2167649270726485837
+            },
+            "ae2:transform": {
+              "count": 8,
+              "hash": 6245413618692963190
+            },
+            "jei:information": {
+              "count": 5,
+              "hash": -3127785074049807284
+            }
+          },
+          "handed": {
+            "ae2:attunement": 8,
+            "ae2:certus_growth": 8,
+            "ae2:charger": 3,
+            "ae2:condenser": 2,
+            "ae2:entropy": 10,
+            "ae2:inscriber": 15,
+            "ae2:transform": 8,
+            "jei:information": 5
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "ae2:attunement": {
+              "count": 8,
+              "hash": -9137530840886407325
+            },
+            "ae2:certus_growth": {
+              "count": 8,
+              "hash": -228680336344859239
+            },
+            "ae2:charger": {
+              "count": 3,
+              "hash": 6894858375338533720
+            },
+            "ae2:condenser": {
+              "count": 2,
+              "hash": 4111492701799687765
+            },
+            "ae2:entropy": {
+              "count": 10,
+              "hash": -6214529610466054607
+            },
+            "ae2:inscriber": {
+              "count": 15,
+              "hash": 2167649270726485837
+            },
+            "ae2:transform": {
+              "count": 8,
+              "hash": 6245413618692963190
+            },
+            "jei:information": {
+              "count": 5,
+              "hash": -3127785074049807284
+            }
+          },
+          "handed": {
+            "ae2:attunement": 8,
+            "ae2:certus_growth": 8,
+            "ae2:charger": 3,
+            "ae2:condenser": 2,
+            "ae2:entropy": 10,
+            "ae2:inscriber": 15,
+            "ae2:transform": 8,
+            "jei:information": 5
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "ae2:attunement": {
+              "count": 8,
+              "hash": -9137530840886407325
+            },
+            "ae2:certus_growth": {
+              "count": 8,
+              "hash": -228680336344859239
+            },
+            "ae2:charger": {
+              "count": 3,
+              "hash": 6894858375338533720
+            },
+            "ae2:condenser": {
+              "count": 2,
+              "hash": 4111492701799687765
+            },
+            "ae2:entropy": {
+              "count": 10,
+              "hash": -6214529610466054607
+            },
+            "ae2:inscriber": {
+              "count": 15,
+              "hash": 2167649270726485837
+            },
+            "ae2:transform": {
+              "count": 8,
+              "hash": 6245413618692963190
+            },
+            "jei:information": {
+              "count": 5,
+              "hash": -3127785074049807284
+            }
+          },
+          "handed": {
+            "ae2:attunement": 8,
+            "ae2:certus_growth": 8,
+            "ae2:charger": 3,
+            "ae2:condenser": 2,
+            "ae2:entropy": 10,
+            "ae2:inscriber": 15,
+            "ae2:transform": 8,
+            "jei:information": 5
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "ae2:attunement": {
+              "count": 8,
+              "hash": -9137530840886407325
+            },
+            "ae2:certus_growth": {
+              "count": 8,
+              "hash": -228680336344859239
+            },
+            "ae2:charger": {
+              "count": 3,
+              "hash": 6894858375338533720
+            },
+            "ae2:condenser": {
+              "count": 2,
+              "hash": 4111492701799687765
+            },
+            "ae2:entropy": {
+              "count": 10,
+              "hash": -6214529610466054607
+            },
+            "ae2:inscriber": {
+              "count": 15,
+              "hash": 2167649270726485837
+            },
+            "ae2:transform": {
+              "count": 8,
+              "hash": 6245413618692963190
+            },
+            "jei:information": {
+              "count": 5,
+              "hash": -3127785074049807284
+            }
+          },
+          "handed": {
+            "ae2:attunement": 8,
+            "ae2:certus_growth": 8,
+            "ae2:charger": 3,
+            "ae2:condenser": 2,
+            "ae2:entropy": 10,
+            "ae2:inscriber": 15,
+            "ae2:transform": 8,
+            "jei:information": 5
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "alcocraft:jei_plugin": {
+      "className": "net.hadrus.alcocraft.neoforge.AlcocraftJeiPlugin",
+      "source": "alcocraft-1.3.6-mc26.2-neoforge.jar:473945",
+      "recipeNanos": 32825715,
+      "verdict": "PROVEN",
+      "records": {
+        "27df9b10e9dd0caf069ebfa22fb091b7": {
+          "fingerprint": {
+            "alcocraft:aging_barrel": {
+              "count": 46,
+              "hash": -6262891886957975333
+            },
+            "alcocraft:keg_brewing": {
+              "count": 14,
+              "hash": 388402217898995005
+            },
+            "alcocraft:large_keg_brewing": {
+              "count": 14,
+              "hash": -2921320565724485975
+            },
+            "jei:information": {
+              "count": 2,
+              "hash": 5295035804858901703
+            }
+          },
+          "handed": {
+            "alcocraft:aging_barrel": 46,
+            "alcocraft:keg_brewing": 14,
+            "alcocraft:large_keg_brewing": 14,
+            "jei:information": 2
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "alcocraft:aging_barrel": {
+              "count": 46,
+              "hash": -6262891886957975333
+            },
+            "alcocraft:keg_brewing": {
+              "count": 14,
+              "hash": 388402217898995005
+            },
+            "alcocraft:large_keg_brewing": {
+              "count": 14,
+              "hash": -2921320565724485975
+            },
+            "jei:information": {
+              "count": 2,
+              "hash": 5295035804858901703
+            }
+          },
+          "handed": {
+            "alcocraft:aging_barrel": 46,
+            "alcocraft:keg_brewing": 14,
+            "alcocraft:large_keg_brewing": 14,
+            "jei:information": 2
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "alcocraft:aging_barrel": {
+              "count": 46,
+              "hash": -6262891886957975333
+            },
+            "alcocraft:keg_brewing": {
+              "count": 14,
+              "hash": 388402217898995005
+            },
+            "alcocraft:large_keg_brewing": {
+              "count": 14,
+              "hash": -2921320565724485975
+            },
+            "jei:information": {
+              "count": 2,
+              "hash": 5295035804858901703
+            }
+          },
+          "handed": {
+            "alcocraft:aging_barrel": 46,
+            "alcocraft:keg_brewing": 14,
+            "alcocraft:large_keg_brewing": 14,
+            "jei:information": 2
+          },
+          "plain": false,
+          "matched": true
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "alcocraft:aging_barrel": {
+              "count": 46,
+              "hash": -6262891886957975333
+            },
+            "alcocraft:keg_brewing": {
+              "count": 14,
+              "hash": 388402217898995005
+            },
+            "alcocraft:large_keg_brewing": {
+              "count": 14,
+              "hash": -2921320565724485975
+            },
+            "jei:information": {
+              "count": 2,
+              "hash": 5295035804858901703
+            }
+          },
+          "handed": {
+            "alcocraft:aging_barrel": 46,
+            "alcocraft:keg_brewing": 14,
+            "alcocraft:large_keg_brewing": 14,
+            "jei:information": 2
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "balm:jei": {
+      "className": "net.blay09.mods.balm.platform.compatibility.recipeviewer.internal.jei.CommonJeiPlugin",
+      "source": "balm-neoforge-26.2-26.2.0.10.jar:1179008",
+      "recipeNanos": 18443,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "betterarcheology:jei_plugin": {
+      "className": "net.Pandarix.compat.jei.JeiPlugin",
+      "source": "betterarcheology-neoforge-26.2-1.3.9.jar:3119542",
+      "recipeNanos": 59054967,
+      "verdict": "MEASURED",
+      "records": {
+        "d2605f6e2bded710e3d2ba6d35de133a": {
+          "fingerprint": {
+            "betterarcheology:identifying": {
+              "count": 3,
+              "hash": 6032342095639057203
+            }
+          },
+          "handed": {
+            "betterarcheology:identifying": 3
+          },
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "betternether:jei_plugin": {
+      "className": "org.betterx.betternether.integrations.jei.JEIPlugin",
+      "source": "BetterNether-26.2.13.jar:27099265",
+      "recipeNanos": 37968958,
+      "verdict": "PROVEN",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {
+            "betternether:forge": {
+              "count": 298,
+              "hash": 1181219389334545733
+            }
+          },
+          "handed": {
+            "betternether:forge": 298
+          },
+          "plain": false,
+          "matched": false
+        },
+        "27df9b10e9dd0caf069ebfa22fb091b7": {
+          "fingerprint": {
+            "betternether:forge": {
+              "count": 298,
+              "hash": 1181219389334545733
+            }
+          },
+          "handed": {
+            "betternether:forge": 298
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "betternether:forge": {
+              "count": 298,
+              "hash": 1181219389334545733
+            }
+          },
+          "handed": {
+            "betternether:forge": 298
+          },
+          "plain": false,
+          "matched": true
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "betternether:forge": {
+              "count": 298,
+              "hash": 1181219389334545733
+            }
+          },
+          "handed": {
+            "betternether:forge": 298
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "create:jei_plugin": {
+      "className": "com.simibubi.create.compat.jei.CreateJEI",
+      "source": "create-adapted-26.2-1.31-public-external-assets.jar:11891630",
+      "recipeNanos": 108052655275,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "create:automatic_brewing": {
+              "count": 301,
+              "hash": 599223366478794600
+            },
+            "create:automatic_packing": {
+              "count": 399,
+              "hash": 4084247295134390103
+            },
+            "create:automatic_shaped": {
+              "count": 6870,
+              "hash": 8568078374324238023
+            },
+            "create:automatic_shapeless": {
+              "count": 2231,
+              "hash": 1419974028340170115
+            },
+            "create:block_cutting": {
+              "count": 404,
+              "hash": -8497772050241610656
+            },
+            "create:compacting": {
+              "count": 10,
+              "hash": -6241815216113607480
+            },
+            "create:conversion": {
+              "count": 2,
+              "hash": 365514413503694137
+            },
+            "create:crushing": {
+              "count": 83,
+              "hash": -1862871217619426443
+            },
+            "create:cutting": {
+              "count": 7,
+              "hash": 524806309311231606
+            },
+            "create:deploying": {
+              "count": 190,
+              "hash": -8313885827202372517
+            },
+            "create:emptying": {
+              "count": 194,
+              "hash": -5207695432256102939
+            },
+            "create:fan_blasting": {
+              "count": 395,
+              "hash": -528798097936546511
+            },
+            "create:fan_smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "create:filling": {
+              "count": 181,
+              "hash": 7637242765819308378
+            },
+            "create:haunting": {
+              "count": 20,
+              "hash": -3905281737352496315
+            },
+            "create:item_application": {
+              "count": 34,
+              "hash": 6388275112632959876
+            },
+            "create:mechanical_crafting": {
+              "count": 7,
+              "hash": 4603722348233417059
+            },
+            "create:milling": {
+              "count": 60,
+              "hash": 2137827212486844798
+            },
+            "create:mixing": {
+              "count": 24,
+              "hash": 3267926389024155772
+            },
+            "create:pressing": {
+              "count": 14,
+              "hash": -1942342249684128764
+            },
+            "create:sandpaper_polishing": {
+              "count": 1,
+              "hash": -2749438337322674627
+            },
+            "create:sequenced_assembly": {
+              "count": 4,
+              "hash": -3045775649317895611
+            },
+            "create:splashing": {
+              "count": 33,
+              "hash": 2820034895070849996
+            },
+            "minecraft:crafting": {
+              "count": 15,
+              "hash": -2879389901042034914
+            }
+          },
+          "handed": {
+            "create:automatic_brewing": 301,
+            "create:automatic_packing": 399,
+            "create:automatic_shaped": 6870,
+            "create:automatic_shapeless": 2231,
+            "create:basin": 0,
+            "create:block_cutting": 404,
+            "create:compacting": 10,
+            "create:conversion": 2,
+            "create:crushing": 83,
+            "create:cutting": 7,
+            "create:deploying": 190,
+            "create:emptying": 194,
+            "create:fan_blasting": 395,
+            "create:fan_smoking": 95,
+            "create:filling": 181,
+            "create:haunting": 20,
+            "create:item_application": 34,
+            "create:mechanical_crafting": 7,
+            "create:milling": 60,
+            "create:mixing": 24,
+            "create:pressing": 14,
+            "create:sandpaper_polishing": 1,
+            "create:sequenced_assembly": 4,
+            "create:splashing": 33,
+            "minecraft:crafting": 15
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "create:automatic_brewing": {
+              "count": 301,
+              "hash": 599223366478794600
+            },
+            "create:automatic_packing": {
+              "count": 399,
+              "hash": 4084247295134390103
+            },
+            "create:automatic_shaped": {
+              "count": 6870,
+              "hash": 8568078374324238023
+            },
+            "create:automatic_shapeless": {
+              "count": 2231,
+              "hash": 1419974028340170115
+            },
+            "create:block_cutting": {
+              "count": 404,
+              "hash": -8497772050241610656
+            },
+            "create:compacting": {
+              "count": 10,
+              "hash": -6241815216113607480
+            },
+            "create:conversion": {
+              "count": 2,
+              "hash": 365514413503694137
+            },
+            "create:crushing": {
+              "count": 83,
+              "hash": -1862871217619426443
+            },
+            "create:cutting": {
+              "count": 7,
+              "hash": 524806309311231606
+            },
+            "create:deploying": {
+              "count": 190,
+              "hash": -8313885827202372517
+            },
+            "create:emptying": {
+              "count": 194,
+              "hash": -5207695432256102939
+            },
+            "create:fan_blasting": {
+              "count": 395,
+              "hash": -528798097936546511
+            },
+            "create:fan_smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "create:filling": {
+              "count": 181,
+              "hash": 7637242765819308378
+            },
+            "create:haunting": {
+              "count": 20,
+              "hash": -3905281737352496315
+            },
+            "create:item_application": {
+              "count": 34,
+              "hash": 6388275112632959876
+            },
+            "create:mechanical_crafting": {
+              "count": 7,
+              "hash": 4603722348233417059
+            },
+            "create:milling": {
+              "count": 60,
+              "hash": 2137827212486844798
+            },
+            "create:mixing": {
+              "count": 24,
+              "hash": 3267926389024155772
+            },
+            "create:pressing": {
+              "count": 14,
+              "hash": -1942342249684128764
+            },
+            "create:sandpaper_polishing": {
+              "count": 1,
+              "hash": -2749438337322674627
+            },
+            "create:sequenced_assembly": {
+              "count": 4,
+              "hash": -3045775649317895611
+            },
+            "create:splashing": {
+              "count": 33,
+              "hash": 2820034895070849996
+            },
+            "minecraft:crafting": {
+              "count": 15,
+              "hash": -2879389901042034914
+            }
+          },
+          "handed": {
+            "create:automatic_brewing": 301,
+            "create:automatic_packing": 399,
+            "create:automatic_shaped": 6870,
+            "create:automatic_shapeless": 2231,
+            "create:basin": 0,
+            "create:block_cutting": 404,
+            "create:compacting": 10,
+            "create:conversion": 2,
+            "create:crushing": 83,
+            "create:cutting": 7,
+            "create:deploying": 190,
+            "create:emptying": 194,
+            "create:fan_blasting": 395,
+            "create:fan_smoking": 95,
+            "create:filling": 181,
+            "create:haunting": 20,
+            "create:item_application": 34,
+            "create:mechanical_crafting": 7,
+            "create:milling": 60,
+            "create:mixing": 24,
+            "create:pressing": 14,
+            "create:sandpaper_polishing": 1,
+            "create:sequenced_assembly": 4,
+            "create:splashing": 33,
+            "minecraft:crafting": 15
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "create:automatic_brewing": {
+              "count": 301,
+              "hash": 599223366478794600
+            },
+            "create:automatic_packing": {
+              "count": 399,
+              "hash": 4084247295134390103
+            },
+            "create:automatic_shaped": {
+              "count": 6870,
+              "hash": 8568078374324238023
+            },
+            "create:automatic_shapeless": {
+              "count": 2231,
+              "hash": 1419974028340170115
+            },
+            "create:block_cutting": {
+              "count": 404,
+              "hash": -8497772050241610656
+            },
+            "create:compacting": {
+              "count": 10,
+              "hash": -6241815216113607480
+            },
+            "create:conversion": {
+              "count": 2,
+              "hash": 365514413503694137
+            },
+            "create:crushing": {
+              "count": 83,
+              "hash": -1862871217619426443
+            },
+            "create:cutting": {
+              "count": 7,
+              "hash": 524806309311231606
+            },
+            "create:deploying": {
+              "count": 190,
+              "hash": -8313885827202372517
+            },
+            "create:emptying": {
+              "count": 194,
+              "hash": -5207695432256102939
+            },
+            "create:fan_blasting": {
+              "count": 395,
+              "hash": -528798097936546511
+            },
+            "create:fan_smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "create:filling": {
+              "count": 181,
+              "hash": 7637242765819308378
+            },
+            "create:haunting": {
+              "count": 20,
+              "hash": -3905281737352496315
+            },
+            "create:item_application": {
+              "count": 34,
+              "hash": 6388275112632959876
+            },
+            "create:mechanical_crafting": {
+              "count": 7,
+              "hash": 4603722348233417059
+            },
+            "create:milling": {
+              "count": 60,
+              "hash": 2137827212486844798
+            },
+            "create:mixing": {
+              "count": 24,
+              "hash": 3267926389024155772
+            },
+            "create:pressing": {
+              "count": 14,
+              "hash": -1942342249684128764
+            },
+            "create:sandpaper_polishing": {
+              "count": 1,
+              "hash": -2749438337322674627
+            },
+            "create:sequenced_assembly": {
+              "count": 4,
+              "hash": -3045775649317895611
+            },
+            "create:splashing": {
+              "count": 33,
+              "hash": 2820034895070849996
+            },
+            "minecraft:crafting": {
+              "count": 15,
+              "hash": -2879389901042034914
+            }
+          },
+          "handed": {
+            "create:automatic_brewing": 301,
+            "create:automatic_packing": 399,
+            "create:automatic_shaped": 6870,
+            "create:automatic_shapeless": 2231,
+            "create:basin": 0,
+            "create:block_cutting": 404,
+            "create:compacting": 10,
+            "create:conversion": 2,
+            "create:crushing": 83,
+            "create:cutting": 7,
+            "create:deploying": 190,
+            "create:emptying": 194,
+            "create:fan_blasting": 395,
+            "create:fan_smoking": 95,
+            "create:filling": 181,
+            "create:haunting": 20,
+            "create:item_application": 34,
+            "create:mechanical_crafting": 7,
+            "create:milling": 60,
+            "create:mixing": 24,
+            "create:pressing": 14,
+            "create:sandpaper_polishing": 1,
+            "create:sequenced_assembly": 4,
+            "create:splashing": 33,
+            "minecraft:crafting": 15
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "create:automatic_brewing": {
+              "count": 301,
+              "hash": 599223366478794600
+            },
+            "create:automatic_packing": {
+              "count": 399,
+              "hash": 4084247295134390103
+            },
+            "create:automatic_shaped": {
+              "count": 6870,
+              "hash": 8568078374324238023
+            },
+            "create:automatic_shapeless": {
+              "count": 2231,
+              "hash": 1419974028340170115
+            },
+            "create:block_cutting": {
+              "count": 404,
+              "hash": -8497772050241610656
+            },
+            "create:compacting": {
+              "count": 10,
+              "hash": -6241815216113607480
+            },
+            "create:conversion": {
+              "count": 2,
+              "hash": 365514413503694137
+            },
+            "create:crushing": {
+              "count": 83,
+              "hash": -1862871217619426443
+            },
+            "create:cutting": {
+              "count": 7,
+              "hash": 524806309311231606
+            },
+            "create:deploying": {
+              "count": 190,
+              "hash": -8313885827202372517
+            },
+            "create:emptying": {
+              "count": 194,
+              "hash": -5207695432256102939
+            },
+            "create:fan_blasting": {
+              "count": 395,
+              "hash": -528798097936546511
+            },
+            "create:fan_smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "create:filling": {
+              "count": 181,
+              "hash": 7637242765819308378
+            },
+            "create:haunting": {
+              "count": 20,
+              "hash": -3905281737352496315
+            },
+            "create:item_application": {
+              "count": 34,
+              "hash": 6388275112632959876
+            },
+            "create:mechanical_crafting": {
+              "count": 7,
+              "hash": 4603722348233417059
+            },
+            "create:milling": {
+              "count": 60,
+              "hash": 2137827212486844798
+            },
+            "create:mixing": {
+              "count": 24,
+              "hash": 3267926389024155772
+            },
+            "create:pressing": {
+              "count": 14,
+              "hash": -1942342249684128764
+            },
+            "create:sandpaper_polishing": {
+              "count": 1,
+              "hash": -2749438337322674627
+            },
+            "create:sequenced_assembly": {
+              "count": 4,
+              "hash": -3045775649317895611
+            },
+            "create:splashing": {
+              "count": 33,
+              "hash": 2820034895070849996
+            },
+            "minecraft:crafting": {
+              "count": 15,
+              "hash": -2879389901042034914
+            }
+          },
+          "handed": {
+            "create:automatic_brewing": 301,
+            "create:automatic_packing": 399,
+            "create:automatic_shaped": 6870,
+            "create:automatic_shapeless": 2231,
+            "create:basin": 0,
+            "create:block_cutting": 404,
+            "create:compacting": 10,
+            "create:conversion": 2,
+            "create:crushing": 83,
+            "create:cutting": 7,
+            "create:deploying": 190,
+            "create:emptying": 194,
+            "create:fan_blasting": 395,
+            "create:fan_smoking": 95,
+            "create:filling": 181,
+            "create:haunting": 20,
+            "create:item_application": 34,
+            "create:mechanical_crafting": 7,
+            "create:milling": 60,
+            "create:mixing": 24,
+            "create:pressing": 14,
+            "create:sandpaper_polishing": 1,
+            "create:sequenced_assembly": 4,
+            "create:splashing": 33,
+            "minecraft:crafting": 15
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "create_connected:jei_plugin": {
+      "className": "com.hlysine.create_connected.compat.CreateConnectedJEI",
+      "source": "create_connected-1.3.3-adapted-26.2-0.7.jar:6688026",
+      "recipeNanos": 727,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "createaddition:jei_plugin": {
+      "className": "com.mrh0.createaddition.compat.jei.CreateAdditionJEI",
+      "source": "createaddition-26.2-1.7.0-adapted-0.16.jar:1753224",
+      "recipeNanos": 53438209,
+      "verdict": "MEASURED",
+      "records": {
+        "d2605f6e2bded710e3d2ba6d35de133a": {
+          "fingerprint": {
+            "createaddition:charging": {
+              "count": 53,
+              "hash": 860292732292188048
+            },
+            "createaddition:liquid_burning": {
+              "count": 3,
+              "hash": 4446400110739461726
+            },
+            "createaddition:rolling": {
+              "count": 11,
+              "hash": 485389198405460574
+            }
+          },
+          "handed": {
+            "createaddition:charging": 53,
+            "createaddition:liquid_burning": 3,
+            "createaddition:rolling": 11
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "createaddition:charging": {
+              "count": 53,
+              "hash": 860292732292188048
+            },
+            "createaddition:liquid_burning": {
+              "count": 3,
+              "hash": 4446400110739461726
+            },
+            "createaddition:rolling": {
+              "count": 11,
+              "hash": 485389198405460574
+            }
+          },
+          "handed": {
+            "createaddition:charging": 53,
+            "createaddition:liquid_burning": 3,
+            "createaddition:rolling": 11
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "createaddition:charging": {
+              "count": 53,
+              "hash": 860292732292188048
+            },
+            "createaddition:liquid_burning": {
+              "count": 3,
+              "hash": 4446400110739461726
+            },
+            "createaddition:rolling": {
+              "count": 11,
+              "hash": 485389198405460574
+            }
+          },
+          "handed": {
+            "createaddition:charging": 53,
+            "createaddition:liquid_burning": 3,
+            "createaddition:rolling": 11
+          },
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "curios:curios": {
+      "className": "top.theillusivec4.curios.common.integration.jei.CuriosJeiPlugin",
+      "source": "curios-neoforge-16.0.0 26.2.jar",
+      "recipeNanos": 5288,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "easy_villagers:easy_villagers": {
+      "className": "de.maxhenkel.easyvillagers.integration.jei.JEIPlugin",
+      "source": "easy-villagers-neoforge-1.1.49 26.2.jar",
+      "recipeNanos": 54498142,
+      "verdict": "MEASURED",
+      "records": {
+        "d2605f6e2bded710e3d2ba6d35de133a": {
+          "fingerprint": {
+            "easy_villagers:breeding": {
+              "count": 8,
+              "hash": -4949064661829090497
+            },
+            "easy_villagers:converting": {
+              "count": 6,
+              "hash": -9075819682652005084
+            },
+            "easy_villagers:incubating": {
+              "count": 1,
+              "hash": -3134798889034306020
+            }
+          },
+          "handed": {
+            "easy_villagers:breeding": 8,
+            "easy_villagers:converting": 6,
+            "easy_villagers:incubating": 1
+          },
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "farmersdelight:jei_plugin": {
+      "className": "vectorwing.farmersdelight.integration.jei.JEIPlugin",
+      "source": "FarmersDelight-26.2-fix2-neoforge.jar:3094658",
+      "recipeNanos": 106336069,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "farmersdelight:cooking": {
+              "count": 152,
+              "hash": -2746510241533894779
+            },
+            "farmersdelight:cutting": {
+              "count": 180,
+              "hash": 5756032753690094760
+            },
+            "farmersdelight:decomposition": {
+              "count": 1,
+              "hash": 5426271638049384553
+            },
+            "jei:information": {
+              "count": 16,
+              "hash": 2323241366982261538
+            }
+          },
+          "handed": {
+            "farmersdelight:cooking": 152,
+            "farmersdelight:cutting": 180,
+            "farmersdelight:decomposition": 1,
+            "jei:information": 16,
+            "minecraft:crafting": 0
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "farmersdelight:cooking": {
+              "count": 152,
+              "hash": -2746510241533894779
+            },
+            "farmersdelight:cutting": {
+              "count": 180,
+              "hash": 5756032753690094760
+            },
+            "farmersdelight:decomposition": {
+              "count": 1,
+              "hash": 5426271638049384553
+            },
+            "jei:information": {
+              "count": 16,
+              "hash": 2323241366982261538
+            }
+          },
+          "handed": {
+            "farmersdelight:cooking": 152,
+            "farmersdelight:cutting": 180,
+            "farmersdelight:decomposition": 1,
+            "jei:information": 16,
+            "minecraft:crafting": 0
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "farmersdelight:cooking": {
+              "count": 152,
+              "hash": -2746510241533894779
+            },
+            "farmersdelight:cutting": {
+              "count": 180,
+              "hash": 5756032753690094760
+            },
+            "farmersdelight:decomposition": {
+              "count": 1,
+              "hash": 5426271638049384553
+            },
+            "jei:information": {
+              "count": 16,
+              "hash": 2323241366982261538
+            }
+          },
+          "handed": {
+            "farmersdelight:cooking": 152,
+            "farmersdelight:cutting": 180,
+            "farmersdelight:decomposition": 1,
+            "jei:information": 16,
+            "minecraft:crafting": 0
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "farmersdelight:cooking": {
+              "count": 152,
+              "hash": -2746510241533894779
+            },
+            "farmersdelight:cutting": {
+              "count": 180,
+              "hash": 5756032753690094760
+            },
+            "farmersdelight:decomposition": {
+              "count": 1,
+              "hash": 5426271638049384553
+            },
+            "jei:information": {
+              "count": 16,
+              "hash": 2323241366982261538
+            }
+          },
+          "handed": {
+            "farmersdelight:cooking": 152,
+            "farmersdelight:cutting": 180,
+            "farmersdelight:decomposition": 1,
+            "jei:information": 16,
+            "minecraft:crafting": 0
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "ftblibrary:jei": {
+      "className": "dev.ftb.mods.ftblibrary.integration.JEIIntegration",
+      "source": "ftb-library-neoforge-26.2.0.10.jar:1631636",
+      "recipeNanos": 559,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "immersive_aircraft:extended_storage": {
+      "className": "immersive_aircraft.combat.JEICCombat",
+      "source": "immersive_aircraft-neoforge-1.7.0 26.2.jar",
+      "recipeNanos": 835,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "italian_delight:jei_integration": {
+      "className": "org.italiansdelight.port.jei.ItalianDelightJeiPlugin",
+      "source": "italian-delight-1.3.1-mc26.2-neoforge.jar:419075",
+      "recipeNanos": 37379540,
+      "verdict": "MEASURED",
+      "records": {
+        "d2605f6e2bded710e3d2ba6d35de133a": {
+          "fingerprint": {
+            "italian_delight:large_wine_keg": {
+              "count": 12,
+              "hash": 7719559254458032162
+            },
+            "italian_delight:wine_keg": {
+              "count": 12,
+              "hash": 7719559254458032162
+            },
+            "italian_delight:wood_oven": {
+              "count": 5,
+              "hash": 3577962301408022349
+            },
+            "jei:information": {
+              "count": 5,
+              "hash": 6525126128707946563
+            }
+          },
+          "handed": {
+            "italian_delight:large_wine_keg": 12,
+            "italian_delight:wine_keg": 12,
+            "italian_delight:wood_oven": 5,
+            "jei:information": 5
+          },
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "jade:main": {
+      "className": "snownee.jade.compat.JEICompat",
+      "source": "Jade-mc26.2-NeoForge-26.2.10.jar:1016197",
+      "recipeNanos": 15122,
+      "verdict": "MEASURED",
+      "records": {
+        "d2605f6e2bded710e3d2ba6d35de133a": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "jei:gui": {
+      "className": "mezz.jei.gui.plugins.JeiGuiPlugin",
+      "source": "jei-26.2-neoforge-30.48.0.244.jar:4749463",
+      "recipeNanos": 875,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "jei:internal": {
+      "className": "mezz.jei.library.plugins.jei.JeiInternalPlugin",
+      "source": "jei-26.2-neoforge-30.48.0.244.jar:4749463",
+      "recipeNanos": 1865019913,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "minecraft:tag_recipes/block": {
+              "count": 1185,
+              "hash": 2053367805607436218
+            },
+            "minecraft:tag_recipes/fluid": {
+              "count": 35,
+              "hash": -68196561628990001
+            },
+            "minecraft:tag_recipes/item": {
+              "count": 3138,
+              "hash": -2541149963777851802
+            }
+          },
+          "handed": {
+            "minecraft:tag_recipes/block": 1185,
+            "minecraft:tag_recipes/fluid": 35,
+            "minecraft:tag_recipes/item": 3138
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "minecraft:tag_recipes/block": {
+              "count": 1185,
+              "hash": 2053367805607436218
+            },
+            "minecraft:tag_recipes/fluid": {
+              "count": 35,
+              "hash": -68196561628990001
+            },
+            "minecraft:tag_recipes/item": {
+              "count": 3138,
+              "hash": -2541149963777851802
+            }
+          },
+          "handed": {
+            "minecraft:tag_recipes/block": 1185,
+            "minecraft:tag_recipes/fluid": 35,
+            "minecraft:tag_recipes/item": 3138
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "minecraft:tag_recipes/block": {
+              "count": 1185,
+              "hash": 2053367805607436218
+            },
+            "minecraft:tag_recipes/fluid": {
+              "count": 35,
+              "hash": -68196561628990001
+            },
+            "minecraft:tag_recipes/item": {
+              "count": 3138,
+              "hash": -2541149963777851802
+            }
+          },
+          "handed": {
+            "minecraft:tag_recipes/block": 1185,
+            "minecraft:tag_recipes/fluid": 35,
+            "minecraft:tag_recipes/item": 3138
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "minecraft:tag_recipes/block": {
+              "count": 1185,
+              "hash": 2053367805607436218
+            },
+            "minecraft:tag_recipes/fluid": {
+              "count": 35,
+              "hash": -68196561628990001
+            },
+            "minecraft:tag_recipes/item": {
+              "count": 3138,
+              "hash": -2541149963777851802
+            }
+          },
+          "handed": {
+            "minecraft:tag_recipes/block": 1185,
+            "minecraft:tag_recipes/fluid": 35,
+            "minecraft:tag_recipes/item": 3138
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "jei:minecraft": {
+      "className": "mezz.jei.library.plugins.vanilla.VanillaPlugin",
+      "source": "jei-26.2-neoforge-30.48.0.244.jar:4749463",
+      "recipeNanos": 53201523981,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "minecraft:anvil": {
+              "count": 6199,
+              "hash": 5840730193409118639
+            },
+            "minecraft:blasting": {
+              "count": 97,
+              "hash": -1710017487271092244
+            },
+            "minecraft:blasting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:brewing": {
+              "count": 270,
+              "hash": -4773134884060832684
+            },
+            "minecraft:campfire_cooking": {
+              "count": 84,
+              "hash": 3432682778521938547
+            },
+            "minecraft:compostable": {
+              "count": 396,
+              "hash": -4223340298952308607
+            },
+            "minecraft:crafting": {
+              "count": 9138,
+              "hash": -909753636457900029
+            },
+            "minecraft:grindstone": {
+              "count": 915,
+              "hash": 1808433238190836962
+            },
+            "minecraft:smelting": {
+              "count": 299,
+              "hash": -3676410449221252536
+            },
+            "minecraft:smelting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:smithing": {
+              "count": 162,
+              "hash": 6496879305876490211
+            },
+            "minecraft:smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "minecraft:smoking_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:stonecutting": {
+              "count": 2454,
+              "hash": 4952919697521958404
+            }
+          },
+          "handed": {
+            "minecraft:anvil": 6199,
+            "minecraft:blasting": 97,
+            "minecraft:blasting_fuel": 1123,
+            "minecraft:brewing": 270,
+            "minecraft:campfire_cooking": 84,
+            "minecraft:compostable": 396,
+            "minecraft:crafting": 9138,
+            "minecraft:grindstone": 915,
+            "minecraft:smelting": 299,
+            "minecraft:smelting_fuel": 1123,
+            "minecraft:smithing": 162,
+            "minecraft:smoking": 95,
+            "minecraft:smoking_fuel": 1123,
+            "minecraft:stonecutting": 2454
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "minecraft:anvil": {
+              "count": 6199,
+              "hash": 4502767873319935912
+            },
+            "minecraft:blasting": {
+              "count": 97,
+              "hash": -1710017487271092244
+            },
+            "minecraft:blasting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:brewing": {
+              "count": 270,
+              "hash": -4773134884060832684
+            },
+            "minecraft:campfire_cooking": {
+              "count": 84,
+              "hash": 3432682778521938547
+            },
+            "minecraft:compostable": {
+              "count": 396,
+              "hash": -4223340298952308607
+            },
+            "minecraft:crafting": {
+              "count": 9138,
+              "hash": -909753636457900029
+            },
+            "minecraft:grindstone": {
+              "count": 915,
+              "hash": 1808433238190836962
+            },
+            "minecraft:smelting": {
+              "count": 299,
+              "hash": -3676410449221252536
+            },
+            "minecraft:smelting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:smithing": {
+              "count": 162,
+              "hash": 6496879305876490211
+            },
+            "minecraft:smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "minecraft:smoking_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:stonecutting": {
+              "count": 2454,
+              "hash": 4952919697521958404
+            }
+          },
+          "handed": {
+            "minecraft:anvil": 6199,
+            "minecraft:blasting": 97,
+            "minecraft:blasting_fuel": 1123,
+            "minecraft:brewing": 270,
+            "minecraft:campfire_cooking": 84,
+            "minecraft:compostable": 396,
+            "minecraft:crafting": 9138,
+            "minecraft:grindstone": 915,
+            "minecraft:smelting": 299,
+            "minecraft:smelting_fuel": 1123,
+            "minecraft:smithing": 162,
+            "minecraft:smoking": 95,
+            "minecraft:smoking_fuel": 1123,
+            "minecraft:stonecutting": 2454
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "minecraft:anvil": {
+              "count": 6199,
+              "hash": 4502767873319935912
+            },
+            "minecraft:blasting": {
+              "count": 97,
+              "hash": -1710017487271092244
+            },
+            "minecraft:blasting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:brewing": {
+              "count": 270,
+              "hash": -4773134884060832684
+            },
+            "minecraft:campfire_cooking": {
+              "count": 84,
+              "hash": 3432682778521938547
+            },
+            "minecraft:compostable": {
+              "count": 396,
+              "hash": -4223340298952308607
+            },
+            "minecraft:crafting": {
+              "count": 9138,
+              "hash": -909753636457900029
+            },
+            "minecraft:grindstone": {
+              "count": 915,
+              "hash": 1808433238190836962
+            },
+            "minecraft:smelting": {
+              "count": 299,
+              "hash": -3676410449221252536
+            },
+            "minecraft:smelting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:smithing": {
+              "count": 162,
+              "hash": 6496879305876490211
+            },
+            "minecraft:smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "minecraft:smoking_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:stonecutting": {
+              "count": 2454,
+              "hash": 4952919697521958404
+            }
+          },
+          "handed": {
+            "minecraft:anvil": 6199,
+            "minecraft:blasting": 97,
+            "minecraft:blasting_fuel": 1123,
+            "minecraft:brewing": 270,
+            "minecraft:campfire_cooking": 84,
+            "minecraft:compostable": 396,
+            "minecraft:crafting": 9138,
+            "minecraft:grindstone": 915,
+            "minecraft:smelting": 299,
+            "minecraft:smelting_fuel": 1123,
+            "minecraft:smithing": 162,
+            "minecraft:smoking": 95,
+            "minecraft:smoking_fuel": 1123,
+            "minecraft:stonecutting": 2454
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "minecraft:anvil": {
+              "count": 6199,
+              "hash": 4502767873319935912
+            },
+            "minecraft:blasting": {
+              "count": 97,
+              "hash": -1710017487271092244
+            },
+            "minecraft:blasting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:brewing": {
+              "count": 270,
+              "hash": -4773134884060832684
+            },
+            "minecraft:campfire_cooking": {
+              "count": 84,
+              "hash": 3432682778521938547
+            },
+            "minecraft:compostable": {
+              "count": 396,
+              "hash": -4223340298952308607
+            },
+            "minecraft:crafting": {
+              "count": 9138,
+              "hash": -909753636457900029
+            },
+            "minecraft:grindstone": {
+              "count": 915,
+              "hash": 1808433238190836962
+            },
+            "minecraft:smelting": {
+              "count": 299,
+              "hash": -3676410449221252536
+            },
+            "minecraft:smelting_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:smithing": {
+              "count": 162,
+              "hash": 6496879305876490211
+            },
+            "minecraft:smoking": {
+              "count": 95,
+              "hash": -47516700333501895
+            },
+            "minecraft:smoking_fuel": {
+              "count": 1123,
+              "hash": 571399062570208464
+            },
+            "minecraft:stonecutting": {
+              "count": 2454,
+              "hash": 4952919697521958404
+            }
+          },
+          "handed": {
+            "minecraft:anvil": 6199,
+            "minecraft:blasting": 97,
+            "minecraft:blasting_fuel": 1123,
+            "minecraft:brewing": 270,
+            "minecraft:campfire_cooking": 84,
+            "minecraft:compostable": 396,
+            "minecraft:crafting": 9138,
+            "minecraft:grindstone": 915,
+            "minecraft:smelting": 299,
+            "minecraft:smelting_fuel": 1123,
+            "minecraft:smithing": 162,
+            "minecraft:smoking": 95,
+            "minecraft:smoking_fuel": 1123,
+            "minecraft:stonecutting": 2454
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "jei:neoforge_gui": {
+      "className": "mezz.jei.neoforge.plugins.neoforge.NeoForgeGuiPlugin",
+      "source": "jei-26.2-neoforge-30.48.0.244.jar:4749463",
+      "recipeNanos": 797,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "polymorph:recipe_transfer": {
+      "className": "com.illusivesoulworks.polymorph.common.integration.PolymorphJeiPlugin",
+      "source": "polymorph_plus-neoforge-1.6.0-26.2.0.jar:308091",
+      "recipeNanos": 642,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "rats:rats": {
+      "className": "com.github.alexthe666.rats.compat.jei.RatsJEIPlugin",
+      "source": "Rats-neoforge-8.1.3.9-26.2.jar:8534070",
+      "recipeNanos": 5044943,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 11,
+              "hash": 1750663328210414485
+            },
+            "rats:archeologist": {
+              "count": 14,
+              "hash": -8363066638976588707
+            },
+            "rats:chef": {
+              "count": 4,
+              "hash": -3573153297689316660
+            }
+          },
+          "handed": {
+            "jei:information": 11,
+            "rats:archeologist": 14,
+            "rats:chef": 4
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 11,
+              "hash": 1750663328210414485
+            },
+            "rats:archeologist": {
+              "count": 14,
+              "hash": -8363066638976588707
+            },
+            "rats:chef": {
+              "count": 4,
+              "hash": -3573153297689316660
+            }
+          },
+          "handed": {
+            "jei:information": 11,
+            "rats:archeologist": 14,
+            "rats:chef": 4
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 11,
+              "hash": 1750663328210414485
+            },
+            "rats:archeologist": {
+              "count": 14,
+              "hash": -8363066638976588707
+            },
+            "rats:chef": {
+              "count": 4,
+              "hash": -3573153297689316660
+            }
+          },
+          "handed": {
+            "jei:information": 11,
+            "rats:archeologist": 14,
+            "rats:chef": 4
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 11,
+              "hash": 1750663328210414485
+            },
+            "rats:archeologist": {
+              "count": 14,
+              "hash": -8363066638976588707
+            },
+            "rats:chef": {
+              "count": 4,
+              "hash": -3573153297689316660
+            }
+          },
+          "handed": {
+            "jei:information": 11,
+            "rats:archeologist": 14,
+            "rats:chef": 4
+          },
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "rechiseled:chiseling_plugin": {
+      "className": "com.supermartijn642.rechiseled.compat.jei.ChiselingJEIPlugin",
+      "source": "rechiseled-1.2.6-neoforge-mc26.2.jar:11916898",
+      "recipeNanos": 100698759,
+      "verdict": "PROVEN",
+      "records": {
+        "27df9b10e9dd0caf069ebfa22fb091b7": {
+          "fingerprint": {
+            "rechiseled:chiseling": {
+              "count": 48,
+              "hash": -4904704595987437110
+            }
+          },
+          "handed": {
+            "rechiseled:chiseling": 48
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "rechiseled:chiseling": {
+              "count": 48,
+              "hash": -4904704595987437110
+            }
+          },
+          "handed": {
+            "rechiseled:chiseling": 48
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "rechiseled:chiseling": {
+              "count": 48,
+              "hash": -4904704595987437110
+            }
+          },
+          "handed": {
+            "rechiseled:chiseling": 48
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "rechiseled:chiseling": {
+              "count": 48,
+              "hash": -4904704595987437110
+            }
+          },
+          "handed": {
+            "rechiseled:chiseling": 48
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "rechiseledae:chiseling_plugin": {
+      "className": "com.supermartijn642.rechiseled.ae.compat.jei.RechiseledCreateJEIPlugin",
+      "source": "rechiseledae-1.0.1-neoforge-mc26.2.jar:922638",
+      "recipeNanos": 796,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "securitycraft:securitycraft": {
+      "className": "net.geforcemods.securitycraft.compat.jei.SCJEIPlugin",
+      "source": "[26.2] SecurityCraft v1.10.2.1.jar:5635388",
+      "recipeNanos": 64730387,
+      "verdict": "PROVEN",
+      "records": {
+        "27df9b10e9dd0caf069ebfa22fb091b7": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 7,
+              "hash": 4308223954565796859
+            },
+            "securitycraft:securitycraft_to_vanilla": {
+              "count": 586,
+              "hash": -8066187364450687880
+            },
+            "securitycraft:vanilla_to_securitycraft": {
+              "count": 586,
+              "hash": 3197096384721586884
+            }
+          },
+          "handed": {
+            "jei:information": 7,
+            "securitycraft:securitycraft_to_vanilla": 586,
+            "securitycraft:vanilla_to_securitycraft": 586
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 7,
+              "hash": 4308223954565796859
+            },
+            "securitycraft:securitycraft_to_vanilla": {
+              "count": 586,
+              "hash": -8066187364450687880
+            },
+            "securitycraft:vanilla_to_securitycraft": {
+              "count": 586,
+              "hash": 3197096384721586884
+            }
+          },
+          "handed": {
+            "jei:information": 7,
+            "securitycraft:securitycraft_to_vanilla": 586,
+            "securitycraft:vanilla_to_securitycraft": 586
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 7,
+              "hash": 4308223954565796859
+            },
+            "securitycraft:securitycraft_to_vanilla": {
+              "count": 586,
+              "hash": -8066187364450687880
+            },
+            "securitycraft:vanilla_to_securitycraft": {
+              "count": 586,
+              "hash": 3197096384721586884
+            }
+          },
+          "handed": {
+            "jei:information": 7,
+            "securitycraft:securitycraft_to_vanilla": 586,
+            "securitycraft:vanilla_to_securitycraft": 586
+          },
+          "plain": false,
+          "matched": true
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "jei:information": {
+              "count": 7,
+              "hash": 4308223954565796859
+            },
+            "securitycraft:securitycraft_to_vanilla": {
+              "count": 586,
+              "hash": -8066187364450687880
+            },
+            "securitycraft:vanilla_to_securitycraft": {
+              "count": 586,
+              "hash": 3197096384721586884
+            }
+          },
+          "handed": {
+            "jei:information": 7,
+            "securitycraft:securitycraft_to_vanilla": 586,
+            "securitycraft:vanilla_to_securitycraft": 586
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "tacz:jei": {
+      "className": "com.tacz.guns.compat.jei.GunModPlugin",
+      "source": "tacz-1.1.8 neoforge.26.2.R3-hotfix4.jar",
+      "recipeNanos": 438443268,
+      "verdict": "PROVEN",
+      "records": {
+        "f95e16b14ef07b952f80a021fab1092a": {
+          "fingerprint": {
+            "tacz:ammo_query": {
+              "count": 19,
+              "hash": -8591082371220748645
+            },
+            "tacz:attachment_query": {
+              "count": 328,
+              "hash": 8095667172800881614
+            },
+            "tacz:gun_smith_table/lrtactical_smith_table": {
+              "count": 9,
+              "hash": 2483604852825128157
+            },
+            "tacz:gun_smith_table/tacz_ammo_workbench": {
+              "count": 24,
+              "hash": -2535848950078112865
+            },
+            "tacz:gun_smith_table/tacz_attachment_workbench": {
+              "count": 95,
+              "hash": 550613633928799875
+            },
+            "tacz:gun_smith_table/tacz_gun_smith_table": {
+              "count": 54,
+              "hash": -6056423492751170468
+            }
+          },
+          "handed": {
+            "tacz:ammo_query": 19,
+            "tacz:attachment_query": 328,
+            "tacz:gun_smith_table/lrtactical_smith_table": 9,
+            "tacz:gun_smith_table/tacz_ammo_workbench": 24,
+            "tacz:gun_smith_table/tacz_attachment_workbench": 95,
+            "tacz:gun_smith_table/tacz_gun_smith_table": 54
+          },
+          "plain": false,
+          "matched": false
+        },
+        "c865c260521a97c6309175401f4fc7e5": {
+          "fingerprint": {
+            "tacz:ammo_query": {
+              "count": 19,
+              "hash": -8591082371220748645
+            },
+            "tacz:attachment_query": {
+              "count": 328,
+              "hash": 8095667172800881614
+            },
+            "tacz:gun_smith_table/lrtactical_smith_table": {
+              "count": 9,
+              "hash": 2483604852825128157
+            },
+            "tacz:gun_smith_table/tacz_ammo_workbench": {
+              "count": 24,
+              "hash": -2535848950078112865
+            },
+            "tacz:gun_smith_table/tacz_attachment_workbench": {
+              "count": 95,
+              "hash": 550613633928799875
+            },
+            "tacz:gun_smith_table/tacz_gun_smith_table": {
+              "count": 54,
+              "hash": -6056423492751170468
+            }
+          },
+          "handed": {
+            "tacz:ammo_query": 19,
+            "tacz:attachment_query": 328,
+            "tacz:gun_smith_table/lrtactical_smith_table": 9,
+            "tacz:gun_smith_table/tacz_ammo_workbench": 24,
+            "tacz:gun_smith_table/tacz_attachment_workbench": 95,
+            "tacz:gun_smith_table/tacz_gun_smith_table": 54
+          },
+          "plain": false,
+          "matched": true
+        },
+        "67c4ad904c0f85e5b489fe510ccc43d6": {
+          "fingerprint": {
+            "tacz:ammo_query": {
+              "count": 19,
+              "hash": -8591082371220748645
+            },
+            "tacz:attachment_query": {
+              "count": 328,
+              "hash": 8095667172800881614
+            },
+            "tacz:gun_smith_table/lrtactical_smith_table": {
+              "count": 9,
+              "hash": 2483604852825128157
+            },
+            "tacz:gun_smith_table/tacz_ammo_workbench": {
+              "count": 24,
+              "hash": -2535848950078112865
+            },
+            "tacz:gun_smith_table/tacz_attachment_workbench": {
+              "count": 95,
+              "hash": 550613633928799875
+            },
+            "tacz:gun_smith_table/tacz_gun_smith_table": {
+              "count": 54,
+              "hash": -6056423492751170468
+            }
+          },
+          "handed": {
+            "tacz:ammo_query": 19,
+            "tacz:attachment_query": 328,
+            "tacz:gun_smith_table/lrtactical_smith_table": 9,
+            "tacz:gun_smith_table/tacz_ammo_workbench": 24,
+            "tacz:gun_smith_table/tacz_attachment_workbench": 95,
+            "tacz:gun_smith_table/tacz_gun_smith_table": 54
+          },
+          "plain": false,
+          "matched": false
+        },
+        "f3b7e98e4a1e72c6b8294bdfea591a77": {
+          "fingerprint": {
+            "tacz:ammo_query": {
+              "count": 19,
+              "hash": -8591082371220748645
+            },
+            "tacz:attachment_query": {
+              "count": 328,
+              "hash": 8095667172800881614
+            },
+            "tacz:gun_smith_table/lrtactical_smith_table": {
+              "count": 9,
+              "hash": 2483604852825128157
+            },
+            "tacz:gun_smith_table/tacz_ammo_workbench": {
+              "count": 24,
+              "hash": -2535848950078112865
+            },
+            "tacz:gun_smith_table/tacz_attachment_workbench": {
+              "count": 95,
+              "hash": 550613633928799875
+            },
+            "tacz:gun_smith_table/tacz_gun_smith_table": {
+              "count": 54,
+              "hash": -6056423492751170468
+            }
+          },
+          "handed": {
+            "tacz:ammo_query": 19,
+            "tacz:attachment_query": 328,
+            "tacz:gun_smith_table/lrtactical_smith_table": 9,
+            "tacz:gun_smith_table/tacz_ammo_workbench": 24,
+            "tacz:gun_smith_table/tacz_attachment_workbench": 95,
+            "tacz:gun_smith_table/tacz_gun_smith_table": 54
+          },
+          "plain": false,
+          "matched": true
+        }
+      }
+    },
+    "toms_storage:jei": {
+      "className": "com.tom.storagemod.jei.JEIHandler",
+      "source": "toms_storage-26.2-2.11.3.jar:880090",
+      "recipeNanos": 988,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "trashcans:jei_plugin": {
+      "className": "com.supermartijn642.trashcans.compat.jei.TrashCansJEIPlugin",
+      "source": "trashcans-1.1.2a-neoforge-mc26.2.jar:214029",
+      "recipeNanos": 864,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "travelersbackpack:travelersbackpack": {
+      "className": "com.tiviacz.travelersbackpack.compat.jei.TravelersBackpackPlugin",
+      "source": "travelersbackpack-neoforge-26.2-11.3.5.jar:1475202",
+      "recipeNanos": 642,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "trinkets:exclusions": {
+      "className": "eu.pb4.trinkets.impl.client.compat.TrinketsJEIPlugin",
+      "source": "trinkets-4.1.1 26.2.jar",
+      "recipeNanos": 2419,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    },
+    "visualworkbench:crafting": {
+      "className": "fuzs.visualworkbench.common.integration.jei.VisualWorkbenchJEIPlugin",
+      "source": "VisualWorkbench-v26.2.1-mc26.2.x-NeoForge.jar:67090",
+      "recipeNanos": 647,
+      "verdict": "MEASURED",
+      "records": {
+        "6188746ceb314f41b12b81977d589ee1": {
+          "fingerprint": {},
+          "handed": {},
+          "plain": false,
+          "matched": false
+        }
+      }
+    }
+  },
+  "disabledJei": [],
+  "searchOffJei": []
+}

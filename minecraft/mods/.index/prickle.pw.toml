@@ -1,0 +1,19 @@
+filename = 'PrickleMC-neoforge-MC26.2-26.2.0.3.jar'
+name = 'Prickle'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'PrickleMC-neoforge-MC26.2-26.2.0.3.jar'
+
+[download]
+hash = '8a60a512e9d5cd43fc013e9147455f41a9781f73'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8397202
+project-id = 1023259

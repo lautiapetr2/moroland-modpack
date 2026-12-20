@@ -1,0 +1,26 @@
+filename = 'immersive_paintings-neoforge-26.2-0.8.2.jar'
+name = 'Immersive Paintings'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.8.2+26.2'
+
+[download]
+hash = 'b463f8d93f8376d743609e7b4210f287c28cad8cab7b0f9591dff5c77f8151f899667e5c7ca54858dac8edaf4b5dcde4248e633d3376ec59b543e677c01c7951'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/6txNkua3/versions/b3hU29o8/immersive_paintings-neoforge-26.2-0.8.2.jar'
+
+[update.modrinth]
+mod-id = '6txNkua3'
+version = 'b3hU29o8'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hYykXjDp'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

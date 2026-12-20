@@ -1,0 +1,19 @@
+filename = 'Ping-Wheel-1.12.1-neoforge-26.2.jar'
+name = 'Ping Wheel'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = 'v1.12.1 for NeoForge 26.2'
+
+[download]
+hash = '0e6ba655e654c72f2971475751fa48c1ca397361'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8457824
+project-id = 734339

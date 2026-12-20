@@ -1,0 +1,11 @@
+{
+  "direct_hit_damage": 7.5,
+  "projectile_velocity": 2.8,
+  "base_portal_count": 3,
+  "bonus_portal_count_at_full_charge": 2,
+  "follow_up_damage_base": 4.5,
+  "follow_up_homing_strength": 0.28,
+  "retarget_radius": 10.0,
+  "follow_up_impact_burst_radius": 2.5,
+  "follow_up_impact_burst_damage_base": 2.5
+}

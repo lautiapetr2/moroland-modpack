@@ -1,0 +1,6 @@
+{
+  "base_damage": 5.0,
+  "raid_mob_ranged_damage_multiplier": 1.5,
+  "raid_mob_fallback_damage": 6.0,
+  "final_damage_multiplier": 1.0
+}

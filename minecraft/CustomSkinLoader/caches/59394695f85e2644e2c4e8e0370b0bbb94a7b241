@@ -1,0 +1,9 @@
+{
+  "id" : "194ad7f6651f4dc2ade9c834ecd610fa",
+  "name" : "Catradora_",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc5NzU0NTMwOTU0MiwKICAicHJvZmlsZUlkIiA6ICIxOTRhZDdmNjY1MWY0ZGMyYWRlOWM4MzRlY2Q2MTBmYSIsCiAgInByb2ZpbGVOYW1lIiA6ICJDYXRyYWRvcmFfIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2YyMmU4OTgzMjY5MTAwMTM2MjIyZTU1NGEzMzQ5MDdmZmU1ZTQ0MDU5NjY1Zjk4ZDcxMGQwZjIwMjIxNWI2ZTEiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ=="
+  } ],
+  "profileActions" : [ ]
+}

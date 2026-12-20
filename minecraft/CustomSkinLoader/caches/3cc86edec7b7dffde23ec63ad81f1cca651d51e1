@@ -1,0 +1,9 @@
+{
+  "id" : "44826a5f01e1460e945601e320d9ad74",
+  "name" : "GiGi_III",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc5NzczNDgzOTk3NCwKICAicHJvZmlsZUlkIiA6ICI0NDgyNmE1ZjAxZTE0NjBlOTQ1NjAxZTMyMGQ5YWQ3NCIsCiAgInByb2ZpbGVOYW1lIiA6ICJHaUdpX0lJSSIsCiAgInRleHR1cmVzIiA6IHsKICAgICJTS0lOIiA6IHsKICAgICAgInVybCIgOiAiaHR0cDovL3RleHR1cmVzLm1pbmVjcmFmdC5uZXQvdGV4dHVyZS8zZTYzYjBkNjU0NDQ3YWViMWJkZjBlYzIzZjAwMmI5YjE3N2E4ODRjYzM0N2I0OTNlMWU0NWFlMzZmNjk5YjJlIgogICAgfQogIH0KfQ=="
+  } ],
+  "profileActions" : [ ]
+}

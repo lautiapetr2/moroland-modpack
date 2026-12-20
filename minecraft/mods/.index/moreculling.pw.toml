@@ -1,0 +1,21 @@
+filename = 'moreculling-neoforge-26.2-1.8.0.jar'
+name = 'More Culling'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.0'
+
+[download]
+hash = 'e1dd2cd1fb4eb3168833cbb0a6c777ec3ef9657083896edea8ffcbb8a73b4162bcf5c80fa972bfa6d15a0c43232ed1cf8eaf208710357c8af4bbc093370416cd'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/51shyZVL/versions/lwEv1Ur6/moreculling-neoforge-26.2-1.8.0.jar'
+
+[update.modrinth]
+mod-id = '51shyZVL'
+version = 'lwEv1Ur6'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

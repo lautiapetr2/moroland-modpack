@@ -1,0 +1,19 @@
+filename = 'pamhc2crops-NEOFORGE-1.26.2-1.0.0.jar'
+name = "Pam's HarvestCraft 2 - Crops"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'pamhc2crops-NEOFORGE-1.26.2-1.0.0.jar'
+
+[download]
+hash = '1b45f56d0f1e66dc148b99df8befc49ed86db904'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9050315
+project-id = 361385

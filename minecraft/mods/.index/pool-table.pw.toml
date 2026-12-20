@@ -1,0 +1,19 @@
+filename = 'pooltable-neoforge-26-1.8.1.jar'
+name = 'Pool Table 🎱'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'pooltable-neoforge-26-1.8.1.jar'
+
+[download]
+hash = 'ffb4224fab4f50bdc0d95f18088a03e8efafbc89'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10067678
+project-id = 1752268

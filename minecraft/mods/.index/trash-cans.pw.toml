@@ -1,0 +1,30 @@
+filename = 'trashcans-1.1.2a-neoforge-mc26.2.jar'
+name = 'Trash Cans'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.2a-neoforge-mc26.2'
+
+[download]
+hash = '594e76d2cba74cff8c2761cd1ccdfffeec200ddfaa548fcc7041cfb1e91a787231493175372a8ccb8c6cd05f0d105c2650467bc82b06134c7861a8ac28137087'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4QrnfueM/versions/ZSccY4aS/trashcans-1.1.2a-neoforge-mc26.2.jar'
+
+[update.modrinth]
+mod-id = '4QrnfueM'
+version = 'ZSccY4aS'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LN9BxssP'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Ce6I4WUE'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rOUBggPv'
+type = 'REQUIRED'

@@ -1,0 +1,9 @@
+{
+  "id" : "c9f46b5104d74376884d9cd912580523",
+  "name" : "G2Mauyi",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc5NzM5NDY2MDMwNiwKICAicHJvZmlsZUlkIiA6ICJjOWY0NmI1MTA0ZDc0Mzc2ODg0ZDljZDkxMjU4MDUyMyIsCiAgInByb2ZpbGVOYW1lIiA6ICJHMk1hdXlpIiwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2NkNTVjM2E5ZTg4Njg2MzUwMzkzZjliODYwNTUwMzAzOGE2OTJhYTcyMjdlMzIyNTQwMTA3NTNlYzMwMWI4ZTIiCiAgICB9CiAgfQp9"
+  } ],
+  "profileActions" : [ ]
+}

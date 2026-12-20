@@ -1,0 +1,22 @@
+filename = 'gravestone-neoforge-1.0.40+26.2.jar'
+name = 'GraveStone Mod'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'neoforge-1.0.40+26.2'
+
+[download]
+hash = 'c6c98777aa0aa9117a72f3038d12336f1c1053879cf751e78fed015622e7c5833982772e515cd990d9a1070ef4f11db0b934dfe37c9e86e85c9d018a8300ead8'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RYtXKJPr/versions/PNDtQA3P/gravestone-neoforge-1.0.40%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'RYtXKJPr'
+version = 'PNDtQA3P'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'

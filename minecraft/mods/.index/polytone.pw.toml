@@ -1,0 +1,19 @@
+filename = 'polytone-26.2-6.11.0-neoforge.jar'
+name = 'Polytone'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2-6.11.0'
+
+[download]
+hash = '086321142ede961468439fada66f88b9b68c46c9e35a917c0b932bdb726df8a37e73e418284691ae25b55ebccd9fe6142cf27d202bea9531717190787b46ecb4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/3qAYkBMB/versions/TICW4871/polytone-26.2-6.11.0-neoforge.jar'
+
+[update.modrinth]
+mod-id = '3qAYkBMB'
+version = 'TICW4871'

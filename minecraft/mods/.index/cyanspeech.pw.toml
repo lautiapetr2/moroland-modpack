@@ -1,0 +1,40 @@
+filename = 'cyanspeech-runtime-0.1.4-0.1.4.jar'
+name = 'cyanspeech'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.1.4+runtime'
+
+[download]
+hash = '6433848c18108d5e918883ac3e762cb9dbfb54d1920b6201e5acafb3c9b71976224163dd909cfd6c76470573a6a558fad8e42e9a719818f8235d98ab38add348'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bxKeisRX/versions/NmoVK0uP/cyanspeech-runtime-0.1.4-0.1.4.jar'
+
+[update.modrinth]
+mod-id = 'bxKeisRX'
+version = 'NmoVK0uP'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bxKeisRX'
+type = 'REQUIRED'
+version = 'UmRZiUcV'

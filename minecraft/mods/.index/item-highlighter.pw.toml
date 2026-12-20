@@ -1,0 +1,22 @@
+filename = 'Highlighter-26.2-neoforge-1.2.2.jar'
+name = 'Item Highlighter'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.2'
+
+[download]
+hash = 'aead72d6a8be2d1a338ab6c6b965cbea5aed5ad17b4137008a62305842208cbb0c725156c0039e7aa8ad42f2a32f1270a8600c5713cb0dd23dfeef7a93330cad'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cVNW5lr6/versions/7GI1pFjX/Highlighter-26.2-neoforge-1.2.2.jar'
+
+[update.modrinth]
+mod-id = 'cVNW5lr6'
+version = '7GI1pFjX'
+
+[[x-prismlauncher-dependencies]]
+addonId = '5faXoLqX'
+type = 'REQUIRED'

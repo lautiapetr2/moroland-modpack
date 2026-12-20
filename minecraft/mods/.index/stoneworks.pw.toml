@@ -1,0 +1,22 @@
+filename = 'Stoneworks-v26.2.0-mc26.2.x-NeoForge.jar'
+name = 'Stoneworks'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2.0'
+
+[download]
+hash = 'ada2dee3f93c388891fe7f2a8e29508dfb8771c537299570143af40f2628448fa30113c596e12ae302604f8f53129d7e1e8eaee95b9b8920f8400f78e937374b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FzyTKtVF/versions/1S7DNXwa/Stoneworks-v26.2.0-mc26.2.x-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'FzyTKtVF'
+version = '1S7DNXwa'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

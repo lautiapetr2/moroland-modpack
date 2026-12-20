@@ -1,0 +1,26 @@
+filename = 'shippy_ships-1.0.28.3-NEOFORGE-MC-26.2.jar'
+name = 'Shippy Ships'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.28.3'
+
+[download]
+hash = 'bf71f99083a1a0fba75ccc670a088450fd7abfc47f5b7b8aea5329f92b0a43a3a3dcdddfcad8820e6640d1e0134e0cd11629f6c5a3902c7e2afe46ef415867c5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/oxBNHOmi/versions/COK0ZjdF/shippy_ships-1.0.28.3-NEOFORGE-MC-26.2.jar'
+
+[update.modrinth]
+mod-id = 'oxBNHOmi'
+version = 'COK0ZjdF'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TDm1EbDQ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bhnA6sV8'
+type = 'REQUIRED'

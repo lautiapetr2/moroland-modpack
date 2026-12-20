@@ -1,0 +1,18 @@
+filename = 'jamlib-neoforge-2.3.3-26.2.x.jar'
+name = 'JamLib'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.3.3+26.2.x'
+
+[download]
+hash = '2e66dfd6c5df90c8e4711d10e7bd9cf271a85c9bfd856b265b9676a89a74335bbe9cae9b490a4f929439303ac2b8c4e3f8a9cc12d24287e4a8ccce5b95c85425'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/IYY9Siz8/versions/Eh2Rk0lK/jamlib-neoforge-2.3.3-26.2.x.jar'
+
+[update.modrinth]
+mod-id = 'IYY9Siz8'
+version = 'Eh2Rk0lK'

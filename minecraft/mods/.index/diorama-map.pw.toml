@@ -1,0 +1,19 @@
+filename = 'diorama-0.14.0+neoforge-26.2.jar'
+name = 'Diorama'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.14.0+neoforge-26.2'
+
+[download]
+hash = '8a2eae9c56bf029ea4cfd2b8297127ce9379273d336b8f154138e8b803f8d5da9960899e1dc554035f0f3990bef4fab3f02b790d4ed699ce7162150bc6a1570d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kwpTgbCk/versions/O8rGcex2/diorama-0.14.0%2Bneoforge-26.2.jar'
+
+[update.modrinth]
+mod-id = 'kwpTgbCk'
+version = 'O8rGcex2'

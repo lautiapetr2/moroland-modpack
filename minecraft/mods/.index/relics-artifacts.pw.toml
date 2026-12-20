@@ -1,0 +1,19 @@
+filename = 'relics_artifacts-neoforge-1.0.6+mc26.2.jar'
+name = 'Relics & Artifacts'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.6+mc26.2'
+
+[download]
+hash = '8a310d9a0aea2cf6e7bbb1bdfc959d77fb76b3099630e32717d21de423db06815bab7b0fa967ec20c1bc4e40625985ab909693f5ca8cc3eb50691166af75cd19'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ny4hiPCS/versions/DAxqKF0l/relics_artifacts-neoforge-1.0.6%2Bmc26.2.jar'
+
+[update.modrinth]
+mod-id = 'Ny4hiPCS'
+version = 'DAxqKF0l'

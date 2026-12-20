@@ -1,0 +1,19 @@
+filename = 'mcw-fences-1.2.1-mc26.2neoforge.jar'
+name = "Macaw's Fences and Walls"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.1'
+
+[download]
+hash = 'c84b214c5cc324d1812fa1b69a9e01231a4352dc3159eb5e77158084385f6e78462d6ca385a4ef8058580acd0fe6ee18285ff483004f208d76ef86a96fe277d1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/GmwLse2I/versions/j11V8ma4/mcw-fences-1.2.1-mc26.2neoforge.jar'
+
+[update.modrinth]
+mod-id = 'GmwLse2I'
+version = 'j11V8ma4'

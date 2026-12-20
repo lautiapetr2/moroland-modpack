@@ -1,0 +1,22 @@
+filename = 'baguettelib-26.2-NeoForge-2.0.7.jar'
+name = 'BaguetteLib'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.0.7'
+
+[download]
+hash = '935f16be8cff053b003544ae5de7e763cfc8d8b9f3c56c6319cd9a841e57a22e03eff6eecf924a61ae04aa94322b22a2d7e821c6fff3dc185fdbb60828f8eb43'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/OfKzpbRU/versions/F7gQ6sVw/baguettelib-26.2-NeoForge-2.0.7.jar'
+
+[update.modrinth]
+mod-id = 'OfKzpbRU'
+version = 'F7gQ6sVw'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'OPTIONAL'

@@ -1,0 +1,11 @@
+{
+  "direct_hit_damage": 6.5,
+  "arrows_per_shot": 2,
+  "arrow_spread_degrees": 4.0,
+  "chain_targets": 2,
+  "chain_radius": 5.0,
+  "chain_damage_base": 2.75,
+  "grave_bloom_on_kill": true,
+  "grave_bloom_radius": 3.5,
+  "grave_bloom_damage_base": 3.0
+}

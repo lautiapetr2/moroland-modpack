@@ -1,0 +1,21 @@
+filename = 'LeavesBeGone-v26.2.0-mc26.2.x-NeoForge.jar'
+name = 'Leaves Be Gone'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.2.0'
+
+[download]
+hash = 'ae7b303f18bae13c5ae79f34ac3201363997b25b630c35a053a693b707c35327d5d9a3a720d5c8004926e5bb97142ae205aab824d64ef6deb2a95ad5fb6c1e2b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/AVq17PqV/versions/c0s9NQ2t/LeavesBeGone-v26.2.0-mc26.2.x-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'AVq17PqV'
+version = 'c0s9NQ2t'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

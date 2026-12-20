@@ -1,0 +1,7 @@
+{
+  "base_damage": 6.0,
+  "burst_radius": 4.0,
+  "owner_slow_falling_duration_ticks": 100,
+  "target_levitation_duration_ticks": 40,
+  "target_levitation_amplifier": 0
+}

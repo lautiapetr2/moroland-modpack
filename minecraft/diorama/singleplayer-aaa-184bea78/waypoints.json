@@ -1,0 +1,22 @@
+[
+  {
+    "id": "63240010-9fbf-4206-bf4b-52e2350a41d6",
+    "name": "Death 18:30",
+    "initials": "D1",
+    "icon": "",
+    "x": -450,
+    "y": 76,
+    "z": 5060,
+    "dimension": "minecraft:overworld",
+    "color": -10460052,
+    "visible": true,
+    "showInWorld": true,
+    "showOnMinimap": true,
+    "showOnMap": true,
+    "folder": "",
+    "kind": "DEATH",
+    "created": 1797629413420,
+    "deleted": false,
+    "edited": false
+  }
+]

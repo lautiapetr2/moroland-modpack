@@ -1,0 +1,9 @@
+{
+  "base_damage": 2.0,
+  "projectile_count": 3,
+  "spread_angle_degrees": 5.0,
+  "projectile_velocity_multiplier": 2.5,
+  "projectile_inaccuracy": 1.0,
+  "crit_bonus_multiplier": 1.5,
+  "damage_bow_when_fired": true
+}

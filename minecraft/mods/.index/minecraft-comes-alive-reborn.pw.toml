@@ -1,0 +1,19 @@
+filename = 'mca-neoforge-8.2.2-26.2.jar'
+name = 'MCA Reborn [Fabric/Forge]'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '[NeoForge 26.2] MCAR - 8.2.2'
+
+[download]
+hash = '0ff0691a38b364e38aba121a196fbdc47f837f12'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10316022
+project-id = 535291

@@ -1,0 +1,53 @@
+filename = 'guideme-26.2.2-alpha.jar'
+name = 'GuideME'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '26.2',
+    '26.3 Pre-Release  1',
+    '26.3 Pre-Release  2',
+    '26.3 Pre-Release  3',
+    '26.3 rc 1',
+    '26.3 rc 2',
+    '26.3 rc 3',
+    '26.3 snapshot 1',
+    '26.3 snapshot 2',
+    '26.3 snapshot 3',
+    '26.3 snapshot 4',
+    '26.3 snapshot 5',
+    '26.3 snapshot 6',
+    '26.3 snapshot 7',
+    '26.3 snapshot 8',
+    '26.3 snapshot 9',
+    '26.3 snapshot 10',
+    '26.3-pre-1',
+    '26.3-pre-2',
+    '26.3-pre-3',
+    '26.3-rc-1',
+    '26.3-rc-2',
+    '26.3-rc-3',
+    '26.3-snapshot-1',
+    '26.3-snapshot-2',
+    '26.3-snapshot-3',
+    '26.3-snapshot-4',
+    '26.3-snapshot-5',
+    '26.3-snapshot-6',
+    '26.3-snapshot-7',
+    '26.3-snapshot-8',
+    '26.3-snapshot-9',
+    '26.3-snapshot-10'
+]
+x-prismlauncher-release-type = 'Alpha'
+x-prismlauncher-version-number = '26.2.2-alpha'
+
+[download]
+hash = '08fea710bd9edec972754dc76c4f06d470d8ec2c73f12e145fc656023c954fd01e699a812ace279cf4d2a427e3b205546339a389e474e62ff043a15a827dd851'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Ck4E7v7R/versions/kCCUXhEU/guideme-26.2.2-alpha.jar'
+
+[update.modrinth]
+mod-id = 'Ck4E7v7R'
+version = 'kCCUXhEU'

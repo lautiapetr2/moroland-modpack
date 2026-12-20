@@ -1,0 +1,22 @@
+filename = 'cristellib-neoforge-26.2-3.1.13.jar'
+name = 'Cristel Lib'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'neoforge-26.2-3.1.13'
+
+[download]
+hash = '71673805b6bbab99d6672eb2fe7acf81d278a85e31b7cd0386111050d510a5f678fd855cd2c36ba21bb6a5bbd7009dbf4f9274264b1caf427fbfad5280c21c13'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/cl223EMc/versions/aRIryrE0/cristellib-neoforge-26.2-3.1.13.jar'
+
+[update.modrinth]
+mod-id = 'cl223EMc'
+version = 'aRIryrE0'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'REQUIRED'

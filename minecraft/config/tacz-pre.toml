@@ -1,0 +1,3 @@
+[gunpack]
+	#When enabled, the mod will not try to overwrite the default pack under .minecraft/tacz
+	DefaultPackDebug = false

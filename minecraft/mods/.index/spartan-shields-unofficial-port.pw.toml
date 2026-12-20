@@ -1,0 +1,19 @@
+filename = 'spartanshields-neoforge-3.1.1.5+26.2.jar'
+name = 'Spartan Shields (Unofficial Port)'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Spartan Shields 3.1.1.5 (NeoForge 26.2)'
+
+[download]
+hash = 'ad91934e918961ba46f68b4ad7ec7968208a49d8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9300800
+project-id = 1750929

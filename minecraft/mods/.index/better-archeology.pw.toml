@@ -1,0 +1,26 @@
+filename = 'betterarcheology-neoforge-26.2-1.3.9.jar'
+name = 'Better Archeology'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2.x-1.3.9'
+
+[download]
+hash = '7cb50b6320385139b441fe07118611f4d5081e9cf787c76ba33a69d743e85cbd0fe716d57403174aa39f2b648c14f13b886c1a6bac425e08817b1b0ab9e7940d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zCh7omyG/versions/IJArJ270/betterarcheology-neoforge-26.2-1.3.9.jar'
+
+[update.modrinth]
+mod-id = 'zCh7omyG'
+version = 'IJArJ270'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'M1953qlQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'

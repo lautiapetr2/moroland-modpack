@@ -1,0 +1,19 @@
+filename = 'cratedelight-26.07.01-26.2-neoforge.jar'
+name = 'Crate Delight'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.07.01-26.2-neoforge'
+
+[download]
+hash = 'dcc279ea3116203766cb8ddcf63c227d3bfc2f96a4a4a8005663f00fbb4fdcd687b898b604a89881b7e8a7f44e8229350bb3cbf019b12c9e9b5c53a6a4890f69'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9rlXSyLg/versions/tUALGrAr/cratedelight-26.07.01-26.2-neoforge.jar'
+
+[update.modrinth]
+mod-id = '9rlXSyLg'
+version = 'tUALGrAr'

@@ -1,0 +1,19 @@
+filename = 'create-adapted-26.2-1.31-public-external-assets.jar'
+name = 'Create: Adapted'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'create-adapted-26.2-1.31-public-external-assets.jar'
+
+[download]
+hash = '77ccb066112b0552ec5a7012a472508f4de34969'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9075359
+project-id = 1651484

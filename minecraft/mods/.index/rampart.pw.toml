@@ -1,0 +1,19 @@
+filename = 'Rampart-neoforge-1.1.0-26.2.jar'
+name = 'Rampart'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'Rampart 1.1.0 (NeoForge 26.2)'
+
+[download]
+hash = 'ee615b026e0b863eaac331112efde708e440d581'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9390465
+project-id = 1763514

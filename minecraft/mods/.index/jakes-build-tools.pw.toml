@@ -1,0 +1,18 @@
+filename = 'jakes-build-tools-v5.0.6.jar'
+name = "Jake's Build Tools"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v5.0.6+mod'
+
+[download]
+hash = '8a36072b673e35afd249f693ba6d86bf0b3aca9fb55122703d4a78136bc2021408447911751ce9fd0a91850f34c282c22c4c24a9ffa4f2f5d807be4b66ebc96d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/DosZdmJF/versions/boMGA2rh/jakes-build-tools-v5.0.6.jar'
+
+[update.modrinth]
+mod-id = 'DosZdmJF'
+version = 'boMGA2rh'

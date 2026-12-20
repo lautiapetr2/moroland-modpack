@@ -1,0 +1,19 @@
+filename = 'FarmersDelight-26.2-fix2-neoforge.jar'
+name = "Farmer's Delight: NeoForge"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'FarmersDelight-26.2-fix2-neoforge.jar'
+
+[download]
+hash = '2e63042498e2d15737a6f524d6a60ffa28b1b57d'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8997022
+project-id = 1707272

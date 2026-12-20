@@ -1,0 +1,7 @@
+{
+  "base_damage": 6.0,
+  "vacuum_duration_ticks": 80,
+  "vacuum_radius": 5.0,
+  "pull_strength": 0.2,
+  "affect_owner": false
+}

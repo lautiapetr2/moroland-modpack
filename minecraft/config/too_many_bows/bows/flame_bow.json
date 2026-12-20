@@ -1,0 +1,10 @@
+{
+  "base_damage": 5.0,
+  "direct_hit_fire_ticks": 80,
+  "apply_direct_hit_slowness": true,
+  "direct_hit_slowness_duration_ticks": 200,
+  "direct_hit_slowness_amplifier": 1,
+  "fire_burst_radius": 5.0,
+  "aoe_fire_damage_fallback": 2.0,
+  "aoe_fire_ticks": 80
+}

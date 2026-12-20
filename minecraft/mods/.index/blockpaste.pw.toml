@@ -1,0 +1,19 @@
+filename = 'blockpaste-neoforge-1.0.0-mc26.2.jar'
+name = 'BlockPaste for WorldEdit'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.0.0'
+
+[download]
+hash = '9d18c4729864d631688befd052b084d2fc5b74fab47c41dea019679e4b8cb2b0aab1e34a0c6da6546857087f03258139804f9da35ace919a9efede9b36a8459f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/K6W8od7Z/versions/RXzMkyQ1/blockpaste-neoforge-1.0.0-mc26.2.jar'
+
+[update.modrinth]
+mod-id = 'K6W8od7Z'
+version = 'RXzMkyQ1'

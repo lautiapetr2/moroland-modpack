@@ -1,0 +1,5 @@
+{
+  "base_damage": 7.0,
+  "phase_through_block_layers": 1,
+  "phase_nudge_multiplier": 0.5
+}

@@ -1,0 +1,25 @@
+filename = 'easy_npc_config_ui-neoforge-26.2-7.21.0.jar'
+name = 'Easy NPC: Config UI'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '7.21.0'
+
+[download]
+hash = '1497c7f837d6602aa35f5641ffaa9d5d49f8cfe14632203f39a124e220902b504a2f854cf10984a2724857adc28c11d8b0c57a6f3480b2cc3fe03763016a09ef'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/uTGjf7vA/versions/8tfS4uqw/easy_npc_config_ui-neoforge-26.2-7.21.0.jar'
+
+[update.modrinth]
+mod-id = 'uTGjf7vA'
+version = '8tfS4uqw'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ngLoLP1P'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Epm6R3P2'
+type = 'REQUIRED'

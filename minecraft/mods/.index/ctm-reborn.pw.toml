@@ -1,0 +1,18 @@
+filename = 'ctm-reborn-neoforge-4.8.1.jar'
+name = 'CTM Reborn'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NeoForge] CTM Reborn 4.8.1 for 26.2'
+
+[download]
+hash = '8976fb0866e8b8d54b03b6a35b7809adc5688de0'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8728532
+project-id = 1665647

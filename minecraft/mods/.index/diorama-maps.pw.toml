@@ -1,0 +1,19 @@
+filename = 'dioramamaps-0.1.1+26.2.jar'
+name = 'Diorama Maps'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2-0.1.1'
+
+[download]
+hash = '0997495966f51dd0f8bb49e150487fed0d5acc4b5794fd786223c06f24c11d433abce1e61f7a53ee1a23244dc363b2750e5f4a483c184e0bdbbe34e5ed1fbdc0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/wqMqcGsU/versions/t6jEoSLU/dioramamaps-0.1.1%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'wqMqcGsU'
+version = 't6jEoSLU'

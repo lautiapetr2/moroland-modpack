@@ -1,0 +1,11 @@
+{
+  "base_damage": 3.0,
+  "projectile_velocity": 3.0,
+  "health_cost": 2.0,
+  "life_drain_duration_ticks": 60,
+  "life_drain_interval_ticks": 20,
+  "life_drain_radius": 10.0,
+  "life_drain_damage": 1.0,
+  "heal_per_target": 0.25,
+  "crit_bonus_multiplier": 1.5
+}

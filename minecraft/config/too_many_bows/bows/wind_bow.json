@@ -1,0 +1,10 @@
+{
+  "base_damage": 3.0,
+  "gust_radius": 4.0,
+  "knockback_strength": 1.1,
+  "gust_bonus_damage": 1.5,
+  "owner_speed_duration_ticks": 60,
+  "owner_speed_amplifier": 1,
+  "owner_slow_falling_duration_ticks": 60,
+  "owner_slow_falling_amplifier": 0
+}

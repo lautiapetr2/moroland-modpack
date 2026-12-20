@@ -1,0 +1,19 @@
+filename = 'disasterpiece-neoforge-26.2-1.1.5.jar'
+name = 'Disasterpiece'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.5+neoforge-26.2'
+
+[download]
+hash = 'c1e01f0da6c3248836efec053f1719301e4133683450f269a580344e68fb006e374798fa64ddedf16a03f16a118174a7476ba7a7c405d86899e7441c6fea6b36'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/zJsWS8YV/versions/eAOcoDhN/disasterpiece-neoforge-26.2-1.1.5.jar'
+
+[update.modrinth]
+mod-id = 'zJsWS8YV'
+version = 'eAOcoDhN'

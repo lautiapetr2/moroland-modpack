@@ -1,0 +1,22 @@
+filename = 'fancy-entity-renderer-neoforge-26.2-0.6.1.jar'
+name = 'Fancy Entity Renderer'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '0.6.1'
+
+[download]
+hash = 'e96e6af7139072ffb171bc6268720fa9e05c24c2a0086bf811925f6d891902760c0742aa67941d9105164c35b02efbfc02ab26c320b143957e0b26022200e533'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RQ6INv2n/versions/VAcw5np6/fancy-entity-renderer-neoforge-26.2-0.6.1.jar'
+
+[update.modrinth]
+mod-id = 'RQ6INv2n'
+version = 'VAcw5np6'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7Z7a9JyH'
+type = 'OPTIONAL'

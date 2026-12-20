@@ -1,0 +1,8 @@
+{
+  "fallback_ranged_damage": 6.0,
+  "light_arrow_damage_divisor": 3.0,
+  "dark_arrow_damage_divisor": 2.0,
+  "dark_arrow_yaw_offset": 5.0,
+  "projectile_velocity": 2.5,
+  "crit_bonus_multiplier": 1.5
+}

@@ -1,0 +1,9 @@
+{
+	"villages": {
+		"village_desert": true,
+		"village_plains": true,
+		"village_savanna": true,
+		"village_snowy": true,
+		"village_taiga": true
+	}
+}

@@ -1,0 +1,9 @@
+{
+  "base_damage": 4.0,
+  "reward_xp_on_hit": false,
+  "require_killing_blow": true,
+  "xp_orb_amount": 10,
+  "xp_blacklist": [
+    "minecraft:armor_stand"
+  ]
+}

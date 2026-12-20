@@ -1,0 +1,30 @@
+filename = 'immersive_aircraft-neoforge-1.7.0+26.2.jar'
+name = 'Immersive Aircraft'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.7.0+26.2'
+
+[download]
+hash = '0d8826781168bf50b107240fb1047ae21eda096b2e8110c358930651fe99deb4fcd18531075d4b104eee2ab21626a08ca55a2e1f8528f5c2bbbc50ee8d9ce465'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/x3HZvrj6/versions/vxF8Fnsx/immersive_aircraft-neoforge-1.7.0%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'x3HZvrj6'
+version = 'vxF8Fnsx'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'rL5g6raM'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'DOUdJVEm'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bXX9h73M'
+type = 'OPTIONAL'

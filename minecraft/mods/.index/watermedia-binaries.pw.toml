@@ -1,0 +1,22 @@
+filename = 'watermedia_binaries-3.0.4.jar'
+name = 'WATERMEDIA: Binaries'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.18.2', '1.19.2', '1.20.1', '1.21.1', '1.21.11', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.0.4'
+
+[download]
+hash = 'ddbcc16052cf1ae9868b771cecce043a85714a09ad37ceb283c40c0901445fcd4ec19bf8e07356bd199e758d4eea527b1de4b9f4a7d448a276f20097ad0d436f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4997XcoK/versions/1SMre5UN/watermedia_binaries-3.0.4.jar'
+
+[update.modrinth]
+mod-id = '4997XcoK'
+version = '1SMre5UN'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'G922NeHS'
+type = 'REQUIRED'

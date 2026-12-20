@@ -1,0 +1,30 @@
+filename = 'naturalist-farmers-delight-compat-1.1.2-neoforge-26.2.jar'
+name = "Naturalist x Farmer's Delight Compat"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'naturalist-farmers-delight-compat-1.1.2-neoforge-26.2.jar'
+
+[download]
+hash = 'bdbf3a559be8774d5b502aa790e82507b54b5162'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9427873
+project-id = 1750181
+
+[[x-prismlauncher-dependencies]]
+addonId = '1106612'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '627986'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '993166'
+type = 'REQUIRED'

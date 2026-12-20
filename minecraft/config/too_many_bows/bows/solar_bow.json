@@ -1,0 +1,9 @@
+{
+  "base_damage": 5.0,
+  "tornado_duration_ticks": 100,
+  "tornado_radius": 3.5,
+  "tornado_fire_ticks": 40,
+  "ranged_damage_divisor": 1.5,
+  "tornado_damage_fallback": 4.0,
+  "final_tornado_damage_multiplier": 1.0
+}

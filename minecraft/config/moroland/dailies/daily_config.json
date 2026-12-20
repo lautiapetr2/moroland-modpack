@@ -1,0 +1,14 @@
+{
+  "timezone": "America/Argentina/Buenos_Aires",
+  "resetHour": 4,
+  "rewardMode": "item",
+  "coinItemId": "minecraft:gold_nugget",
+  "coinCommand": "eco give %player% %amount%",
+  "rewardEasy": 10,
+  "rewardMedium": 25,
+  "rewardHard": 60,
+  "rewardVeryHard": 120,
+  "bonusAllTen": 100,
+  "maxPerCategoryPerDay": 2,
+  "dropOverflowCoins": true
+}

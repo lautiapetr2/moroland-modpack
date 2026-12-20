@@ -1,0 +1,18 @@
+filename = 'BadOptimizations-3.0.1-26.1-4.jar'
+name = 'BadOptimizations'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3', '26.4 Pre-Release  2', '26.4-pre-2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.0.1'
+
+[download]
+hash = 'e3a467a36337421a54a94c6eee8fcde6a833ee25610861501bcf82742c82d5d1750b08d06d4b95152076e18adf1064cbad187be7c7928b761c0b8805a8cd6a86'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/g96Z4WVZ/versions/J0NMnnFn/BadOptimizations-3.0.1-26.1-4.jar'
+
+[update.modrinth]
+mod-id = 'g96Z4WVZ'
+version = 'J0NMnnFn'

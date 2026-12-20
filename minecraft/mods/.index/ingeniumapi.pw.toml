@@ -1,0 +1,19 @@
+filename = 'ingeniumapi-1.1-NEOFORGE-MC-26.X.jar'
+name = 'Ingenium API'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1'
+
+[download]
+hash = '943a299eb9d39cd19bd00eea19fd1b5674b7602813d3bc57f9ac490713bd0eabad9304eb728d31786b129581c0c3a634102ed82df1cabb2ffd732c6b869e77e3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bhnA6sV8/versions/yETvYoFM/ingeniumapi-1.1-NEOFORGE-MC-26.X.jar'
+
+[update.modrinth]
+mod-id = 'bhnA6sV8'
+version = 'yETvYoFM'

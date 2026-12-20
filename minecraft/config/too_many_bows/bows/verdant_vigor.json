@@ -1,0 +1,11 @@
+{
+  "fallback_ranged_damage": 6.0,
+  "arrow_damage_divisor": 2.25,
+  "health_boost_amplifier": 1,
+  "ally_regeneration_radius": 5.0,
+  "regeneration_interval_ticks": 40,
+  "regeneration_duration_ticks": 40,
+  "regeneration_amplifier": 0,
+  "projectile_velocity": 2.5,
+  "crit_bonus_multiplier": 1.5
+}

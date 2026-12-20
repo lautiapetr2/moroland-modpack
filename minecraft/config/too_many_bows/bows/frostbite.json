@@ -1,0 +1,8 @@
+{
+  "base_damage": 5.0,
+  "frost_burst_radius": 4.0,
+  "direct_hit_slowness_duration_ticks": 75,
+  "direct_hit_slowness_amplifier": 5,
+  "aoe_slowness_duration_ticks": 75,
+  "aoe_slowness_amplifier": 5
+}

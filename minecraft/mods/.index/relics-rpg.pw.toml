@@ -1,0 +1,26 @@
+filename = 'relics-neoforge-1.4.1+26.2.jar'
+name = 'Relics (RPG Series)'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.4.1+26.2-neoforge'
+
+[download]
+hash = '295a7084959309044d4d723fcc9b2ad6f3129da5e4a97698e731a2aa906c66a207f501ef16f1ad057b7fd056b09e02f78cfb24615f1803d71fdfe4409e6d4db5'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BDQucwF0/versions/w12nObMJ/relics-neoforge-1.4.1%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'BDQucwF0'
+version = 'w12nObMJ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'XvoWJaA2'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'AqaIIO6D'
+type = 'REQUIRED'

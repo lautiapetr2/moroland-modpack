@@ -1,0 +1,9 @@
+{
+  "id" : "c5519f313a514244a59d94c01d978fcd",
+  "name" : "delfinita",
+  "properties" : [ {
+    "name" : "textures",
+    "value" : "ewogICJ0aW1lc3RhbXAiIDogMTc5Njg0Mjg4NDg3NCwKICAicHJvZmlsZUlkIiA6ICJjNTUxOWYzMTNhNTE0MjQ0YTU5ZDk0YzAxZDk3OGZjZCIsCiAgInByb2ZpbGVOYW1lIiA6ICJkZWxmaW5pdGEiLAogICJ0ZXh0dXJlcyIgOiB7CiAgICAiU0tJTiIgOiB7CiAgICAgICJ1cmwiIDogImh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvNGZkYzUwYmI5Y2IyYTM2MzU4OGMzYmI1OTAxMTExOTY4MjFmZGQxMjhiMDUwZmQ3YjQ2Mjk3ZjA0OWU5MTRmZSIsCiAgICAgICJtZXRhZGF0YSIgOiB7CiAgICAgICAgIm1vZGVsIiA6ICJzbGltIgogICAgICB9CiAgICB9CiAgfQp9"
+  } ],
+  "profileActions" : [ ]
+}

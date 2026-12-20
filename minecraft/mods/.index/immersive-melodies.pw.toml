@@ -1,0 +1,19 @@
+filename = 'immersive_melodies-neoforge-0.8.6+26.2.jar'
+name = 'Immersive Melodies'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '0.8.6+26.2'
+
+[download]
+hash = '305d6f53052fd8688ccffe20f4bf6c24540fea29febf6e6a9c3d3aaa6633ec922a0af0bc8e1b46db9776820d23ebdab3e6520d77af4158f3c3e542f2f209d39d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/TaSmHw8V/versions/KU4HPveK/immersive_melodies-neoforge-0.8.6%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'TaSmHw8V'
+version = 'KU4HPveK'

@@ -1,0 +1,16 @@
+{
+  "direct_hit_damage": 9.5,
+  "max_souls": 3,
+  "souls_gained_per_kill": 1,
+  "bonus_arrow_damage_per_soul": 1.5,
+  "skull_damage_base": 6.0,
+  "skull_seek_radius": 14.0,
+  "skull_speed": 0.72,
+  "skull_max_hits": 3,
+  "soul_lantern_synergy_enabled": true,
+  "soul_lantern_max_souls": 10,
+  "soul_lantern_bonus_arrow_damage_per_soul": 9.0,
+  "soul_lantern_skull_damage_multiplier": 6.0,
+  "soul_lantern_flat_release_bonus_damage": 12.0,
+  "soul_lantern_bonus_extra_skulls": 3
+}

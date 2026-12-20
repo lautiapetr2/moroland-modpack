@@ -1,0 +1,22 @@
+filename = 'ranged_weapon_api-neoforge-4.0.0+26.2.jar'
+name = 'Ranged Weapon API'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '4.0.0+26.2'
+
+[download]
+hash = '432201d8930d1d79d7353a48ea92c4f02329576c'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8817435
+project-id = 962162
+
+[[x-prismlauncher-dependencies]]
+addonId = '580555'
+type = 'OPTIONAL'

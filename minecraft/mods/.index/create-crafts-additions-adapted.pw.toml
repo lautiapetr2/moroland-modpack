@@ -1,0 +1,22 @@
+filename = 'createaddition-26.2-1.7.0-adapted-0.16.jar'
+name = 'Create Crafts & Additions: Adapted'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'createaddition-26.2-1.7.0-adapted-0.16.jar'
+
+[download]
+hash = '6f5b337c0fae5420bb8864a03dcc617c330f9d41'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8993755
+project-id = 1683430
+
+[[x-prismlauncher-dependencies]]
+addonId = '1651484'
+type = 'REQUIRED'

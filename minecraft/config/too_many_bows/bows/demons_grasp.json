@@ -1,0 +1,6 @@
+{
+  "base_damage": 2.0,
+  "projectile_velocity": 3.0,
+  "charge_divisor": 20.0,
+  "crit_bonus_multiplier": 1.5
+}

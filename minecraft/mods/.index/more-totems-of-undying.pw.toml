@@ -1,0 +1,19 @@
+filename = 'moretotems-neoforge-26.2-2.25.0.jar'
+name = 'More Totems of Undying'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.25.0'
+
+[download]
+hash = '3332ac3d75bc6ed477bdcf73fb6bcf1b46a797c4be3b60e9f9dfc293b6c2337dcd3bf1a65b3c6b7b41223186bc13f96505fb941c9cb2ba226099cc22487e600f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Xt0pMhSq/versions/dZiJDbYU/moretotems-neoforge-26.2-2.25.0.jar'
+
+[update.modrinth]
+mod-id = 'Xt0pMhSq'
+version = 'dZiJDbYU'

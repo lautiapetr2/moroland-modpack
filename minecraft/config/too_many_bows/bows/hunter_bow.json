@@ -1,0 +1,17 @@
+{
+  "base_damage": 5.0,
+  "require_killing_blow": true,
+  "cow_beef_min": 1,
+  "cow_beef_max": 3,
+  "cow_leather_min": 0,
+  "cow_leather_max": 1,
+  "pig_pork_min": 1,
+  "pig_pork_max": 3,
+  "sheep_mutton_min": 1,
+  "sheep_mutton_max": 3,
+  "chicken_meat_min": 1,
+  "chicken_meat_max": 1,
+  "rabbit_meat_min": 1,
+  "rabbit_meat_max": 2,
+  "rabbit_foot_chance": 0.1
+}

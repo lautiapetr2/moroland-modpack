@@ -1,0 +1,23 @@
+{
+	"desert_tomb": {
+		"desert_tomb": true
+	},
+	"forgotten_shrine": {
+		"forgotten_shrine": true
+	},
+	"old_reactor": {
+		"old_reactor": true
+	},
+	"ruined_watchtower": {
+		"ruined_watchtower": true
+	},
+	"sea_skeleton": {
+		"sea_skeleton": true
+	},
+	"sky_monolith": {
+		"sky_monolith": true
+	},
+	"the_collector": {
+		"the_collector": true
+	}
+}

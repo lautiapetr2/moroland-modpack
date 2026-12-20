@@ -1,0 +1,25 @@
+filename = 'sound-physics-remastered-neoforge-1.5.2+26.2.jar'
+name = 'Sound Physics Remastered'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = 'neoforge-1.5.2+26.2'
+
+[download]
+hash = 'dd57964177e6aa8905df2ef30a3cce9e63c466e67ad5b4b910c89a7d075f62d74f5809351c96bc7bcc8e168ef6fec33f5a070a5c8ab84fb72bd4217476a306eb'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qyVF9oeo/versions/CA1gc9mX/sound-physics-remastered-neoforge-1.5.2%2B26.2.jar'
+
+[update.modrinth]
+mod-id = 'qyVF9oeo'
+version = 'CA1gc9mX'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9eGKb6K1'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'

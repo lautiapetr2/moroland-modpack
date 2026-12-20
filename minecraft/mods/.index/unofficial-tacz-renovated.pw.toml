@@ -1,0 +1,50 @@
+filename = 'tacz-1.1.8+neoforge.26.2.R3-hotfix4.jar'
+name = '[UNOFFICIAL]TaCZ Renovated'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'tacz-1.1.8+neoforge.26.2.R3-hotfix4.jar'
+
+[download]
+hash = 'f3183e6cfcd15e2fc6874073b1dc5d8eeab54dc5'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9339867
+project-id = 1663324
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '348521'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1659175'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1283899'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '274259'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '455508'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '310111'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '243190'
+type = 'OPTIONAL'

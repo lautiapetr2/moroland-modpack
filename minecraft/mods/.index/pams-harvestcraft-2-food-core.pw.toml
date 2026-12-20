@@ -1,0 +1,19 @@
+filename = 'pamhc2foodcore-NEOFORGE-1.26.2-1.0.0.jar'
+name = "Pam's HarvestCraft 2 - Food Core"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'pamhc2foodcore-NEOFORGE-1.26.2-1.0.0.jar'
+
+[download]
+hash = '8eb95f1170c5a4e7796425a3fae9b9a1149ec293'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9050309
+project-id = 372534

@@ -1,0 +1,29 @@
+filename = 'ad-astra-neoforge-26.2-1.16.24-adapted-0.185-public-external-assets.jar'
+name = 'Ad Astra: Adapted'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'ad-astra-neoforge-26.2-1.16.24-adapted-0.185-public-external-assets.jar'
+
+[download]
+hash = '094e26a46e48489f73bf87dba956891949b13dc6'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8995277
+project-id = 1683033
+
+[[x-prismlauncher-dependencies]]
+addonId = '570073'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '714059'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1665647'
+type = 'REQUIRED'

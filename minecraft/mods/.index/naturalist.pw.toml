@@ -1,0 +1,19 @@
+filename = 'naturalist-2.0.7-neoforge-26.2.jar'
+name = 'Naturalist'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '2.0.7+26.2-neoforge'
+
+[download]
+hash = '8c63dd84af5e0256b41814953173dbb5adb7d0fd39a46beb41a31c1470eb6bb580acd9b0ae45edbe2fa00f00be1fcef187bc19b7dc205d83b65c3c1c1ffca9cf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/F8BQNPWX/versions/HCQ2u5Tt/naturalist-2.0.7-neoforge-26.2.jar'
+
+[update.modrinth]
+mod-id = 'F8BQNPWX'
+version = 'HCQ2u5Tt'

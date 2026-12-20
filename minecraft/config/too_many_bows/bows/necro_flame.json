@@ -1,0 +1,8 @@
+{
+  "base_damage": 5.0,
+  "bonus_fire_damage": 4.0,
+  "ranged_damage_to_direct_damage_divisor": 2.5,
+  "fire_ticks": 200,
+  "cursed_flame_duration_ticks": 160,
+  "cursed_flame_amplifier": 0
+}

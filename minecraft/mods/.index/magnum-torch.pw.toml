@@ -1,0 +1,22 @@
+filename = 'MagnumTorch-v26.2.0-mc26.2.x-NeoForge.jar'
+name = 'Magnum Torch'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2.0'
+
+[download]
+hash = '40b48d3bcba7eb18bce4ca5a1f64bd506f75e46d1d8662e8d359c6fce0771b6905fece3f8fcb6c146b7d7d3af48e4fdd7b73f926ad7b7b85078dca07a7a05aa9'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/jorDmSKv/versions/Gvcc2Prl/MagnumTorch-v26.2.0-mc26.2.x-NeoForge.jar'
+
+[update.modrinth]
+mod-id = 'jorDmSKv'
+version = 'Gvcc2Prl'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'QAGBst4M'
+type = 'REQUIRED'

@@ -1,0 +1,38 @@
+filename = 'toms_storage-26.2-2.11.3.jar'
+name = "Tom's Simple Storage Mod"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '26.2-2.11.3'
+
+[download]
+hash = '4748713eacd282bcd79dcc9eb2333c481185d9b1daa6098f59f93756d93c6fd07fada5dfd84e574f1f829c22e230d0e2f117a70ad4e3052eda622b7ca22f9c65'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XZNI4Cpy/versions/3n9VMENQ/toms_storage-26.2-2.11.3.jar'
+
+[update.modrinth]
+mod-id = 'XZNI4Cpy'
+version = '3n9VMENQ'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'tagwiZkJ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hMlaZH8f'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'

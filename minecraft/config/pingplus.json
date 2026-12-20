@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "showIcon": false,
+  "colorMode": "GRADIENT",
+  "format": "%dms",
+  "textShadow": true,
+  "autoOptimize": true,
+  "qosPriority": true,
+  "hudEnabled": false,
+  "spikeAlert": true,
+  "hudCorner": "TOP_LEFT"
+}

@@ -1,0 +1,46 @@
+filename = 'epic-structures-dungeons-1.2.9.jar'
+name = 'Epic Structures: Dungeons'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [
+    '1.19',
+    '1.19.1',
+    '1.19.2',
+    '1.19.3',
+    '1.19.4',
+    '1.20',
+    '1.20.1',
+    '1.20.2',
+    '1.20.3',
+    '1.20.4',
+    '1.21',
+    '1.21.1',
+    '1.21.2',
+    '1.21.3',
+    '1.21.4',
+    '1.21.5',
+    '1.21.6',
+    '1.21.7',
+    '1.21.8',
+    '1.21.9',
+    '1.21.10',
+    '1.21.11',
+    '26.1',
+    '26.1.1',
+    '26.1.2',
+    '26.2'
+]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2.9+mod'
+
+[download]
+hash = '8ecb5d6ec45d4b4e9b15fc232c027c4bdd8ff8b232528f9b4052f1957c1fee892e10256a4bf565e4f060395637de4538231f43aa3a50b681c6b982a4681d8ff4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/t0YT91nL/versions/rOO1d5v3/epic-structures-dungeons-1.2.9.jar'
+
+[update.modrinth]
+mod-id = 't0YT91nL'
+version = 'rOO1d5v3'

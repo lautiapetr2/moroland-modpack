@@ -1,0 +1,7 @@
+{
+  "base_damage": 7.0,
+  "aoe_radius": 2.0,
+  "aoe_damage_multiplier": 0.6666667,
+  "cloud_duration_ticks": 100,
+  "cloud_dot_damage_multiplier": 0.5
+}

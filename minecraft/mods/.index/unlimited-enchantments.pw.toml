@@ -1,0 +1,19 @@
+filename = 'unlimited-enchantments-1.2+26.2-neoforge-forge.jar'
+name = 'Unlimited Enchantments'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.2'
+
+[download]
+hash = 'ec5657fbf0a52b4d9267bc1c8596cd725ef6e92c05a7d534205f267d8d3b090a9cb118ac8b11ff5850c23fc6942c6ddf77b5b78240a3302f11bfb19c19b463e7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/5JZ1rVU6/versions/nYjrYV0i/unlimited-enchantments-1.2%2B26.2-neoforge-forge.jar'
+
+[update.modrinth]
+mod-id = '5JZ1rVU6'
+version = 'nYjrYV0i'

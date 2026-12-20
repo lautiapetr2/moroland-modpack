@@ -1,0 +1,18 @@
+filename = 'ResourcefulLib-5.0.4.jar'
+name = 'Resourceful Lib'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[NeoForge] Resourceful Lib 5.0.4'
+
+[download]
+hash = '71f3c46d72c472dd3232a02d4cbf217e36888ac7'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8797757
+project-id = 570073

@@ -1,0 +1,37 @@
+{
+	"desert_tomb": {
+		"salt": 208238984,
+		"separation": 24,
+		"spacing": 80
+	},
+	"forgotten_shrine": {
+		"salt": 1292220763,
+		"separation": 16,
+		"spacing": 48
+	},
+	"old_reactor": {
+		"salt": 1202052625,
+		"separation": 24,
+		"spacing": 80
+	},
+	"ruined_watchtower": {
+		"salt": 48118811,
+		"separation": 20,
+		"spacing": 64
+	},
+	"sea_skeleton": {
+		"salt": 430365292,
+		"separation": 24,
+		"spacing": 60
+	},
+	"sky_monolith": {
+		"salt": 586492396,
+		"separation": 24,
+		"spacing": 80
+	},
+	"the_collector": {
+		"salt": 70166726,
+		"separation": 24,
+		"spacing": 80
+	}
+}

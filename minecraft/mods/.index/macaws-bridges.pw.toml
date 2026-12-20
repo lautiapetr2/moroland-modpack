@@ -1,0 +1,19 @@
+filename = 'mcw-bridges-3.1.2-mc26.2neoforge.jar'
+name = "Macaw's Bridges"
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.1.2'
+
+[download]
+hash = '5cdebb8a36e991d04e46df6cbd447fe3301b8b0da96cf5260058488a831704442106c7e4e007601f757310ac44389fffb9925743a21f8d77eb5059bd2f76fce1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/GURcjz8O/versions/VA1Q4KvP/mcw-bridges-3.1.2-mc26.2neoforge.jar'
+
+[update.modrinth]
+mod-id = 'GURcjz8O'
+version = 'VA1Q4KvP'

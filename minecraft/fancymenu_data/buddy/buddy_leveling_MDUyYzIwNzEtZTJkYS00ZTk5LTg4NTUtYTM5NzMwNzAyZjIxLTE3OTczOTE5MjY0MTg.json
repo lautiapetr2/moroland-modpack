@@ -1,0 +1,82 @@
+{
+  "level": 17,
+  "experience": 50412,
+  "achievements": {
+    "FIRST_STEPS": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "FRIENDLY_TOUCH": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "CARETAKER": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "PLAYFUL_FRIEND": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "CLEANUP_CREW": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "BEST_BUDDIES": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "WELL_FED": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "ENERGIZER": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "FUN_TIMES": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "MARATHON_SESSION": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "MASTER_TRAINER": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "COMPLETION_COLLECTOR": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "MIDNIGHT_COMPANION": {
+      "unlocked": true,
+      "unlockTimestamp": 1797729539861
+    },
+    "DESIGN_MARATHON": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "LOYAL_FRIEND": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "PERFECT_HARMONY": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    },
+    "ACHIEVEMENT_HUNTER": {
+      "unlocked": false,
+      "unlockTimestamp": 0
+    }
+  },
+  "activity": {
+    "petCount": 130,
+    "feedCount": 0,
+    "playCount": 9,
+    "poopCleanCount": 12,
+    "totalSessionTime": 16716,
+    "layoutCreationCount": 0
+  }
+}

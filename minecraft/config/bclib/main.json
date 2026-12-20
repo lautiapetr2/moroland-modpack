@@ -1,0 +1,12 @@
+{
+  "create_version": "26.2.11",
+  "patches": {
+    "apply_patches": true
+  },
+  "wooden_content": {
+    "wooden_furniture": true,
+    "wooden_utility_blocks": true,
+    "vanilla_wooden_utility_blocks": true
+  },
+  "modify_version": "26.2.11"
+}

@@ -1,0 +1,8 @@
+{
+  "base_damage": 5.0,
+  "water_inertia": 1.0,
+  "direct_hit_slowness_duration_ticks": 60,
+  "direct_hit_slowness_amplifier": 2,
+  "water_bind_slowness_duration_ticks": 20,
+  "water_bind_slowness_amplifier": 4
+}

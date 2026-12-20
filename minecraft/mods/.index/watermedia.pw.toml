@@ -1,0 +1,22 @@
+filename = 'watermedia-3.0.4.jar'
+name = 'WATERMeDIA: Multimedia API'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.18.2', '1.19.2', '1.20.1', '1.21.1', '1.21.11', '26.1.2', '26.2', '26.3' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '3.0.4'
+
+[download]
+hash = '057bf6a2fbc682277b7b47c2937ba85c43f51a365e6128beddc4941099862f2db4a6bbf4f858fc8481ae9fca1060a535e62cd9d709a702f35e9c7736a1c962e1'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/G922NeHS/versions/Gx14WSSj/watermedia-3.0.4.jar'
+
+[update.modrinth]
+mod-id = 'G922NeHS'
+version = 'Gx14WSSj'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4997XcoK'
+type = 'REQUIRED'

@@ -1,0 +1,10 @@
+{
+  "base_damage": 6.0,
+  "homing_range": 20.0,
+  "speed": 0.7,
+  "homing_factor": 0.2,
+  "ranged_damage_fallback": 6.0,
+  "final_damage_multiplier": 1.0,
+  "levitation_duration_ticks": 40,
+  "levitation_amplifier": 1
+}

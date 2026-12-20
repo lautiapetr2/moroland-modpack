@@ -1,0 +1,5 @@
+{
+  "base_damage": 5.0,
+  "spawn_lightning_on_entity_hit": true,
+  "spawn_lightning_on_block_hit": true
+}

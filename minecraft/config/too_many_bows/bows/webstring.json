@@ -1,0 +1,5 @@
+{
+  "base_damage": 4.0,
+  "slowness_duration_ticks": 60,
+  "slowness_amplifier": 1
+}

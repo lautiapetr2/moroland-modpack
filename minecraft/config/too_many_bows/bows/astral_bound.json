@@ -1,0 +1,5 @@
+{
+  "base_damage": 7.0,
+  "max_ricochets": 6,
+  "ricochet_velocity_multiplier": 0.7
+}

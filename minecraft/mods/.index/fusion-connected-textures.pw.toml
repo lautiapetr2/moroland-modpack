@@ -1,0 +1,18 @@
+filename = 'fusion-1.3.17-neoforge-mc26.2.jar'
+name = 'Fusion (Connected Textures)'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.3.17-neoforge-mc26.2'
+
+[download]
+hash = '6a8a6e4e9544948d5d389cc6caf8a7a72c3065d5a29f312089de7dc072af3c5c4b6cc3d0dd674d1cc19b2d2810edaf565e6786588f3b8ad1154382626a92b64b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/p19vrgc2/versions/o60K4mzw/fusion-1.3.17-neoforge-mc26.2.jar'
+
+[update.modrinth]
+mod-id = 'p19vrgc2'
+version = 'o60K4mzw'

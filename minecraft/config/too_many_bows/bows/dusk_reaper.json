@@ -1,0 +1,9 @@
+{
+  "base_damage": 8.0,
+  "ranged_damage_multiplier": 2.0,
+  "final_damage_multiplier": 1.0,
+  "slowness_duration_ticks": 60,
+  "slowness_amplifier": 1,
+  "weakness_duration_ticks": 60,
+  "weakness_amplifier": 1
+}

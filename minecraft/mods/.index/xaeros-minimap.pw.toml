@@ -1,0 +1,22 @@
+filename = 'xaerominimap-neoforge-26.2-26.6.3.jar'
+name = "Xaero's Minimap"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'neoforge-26.2-26.6.3'
+
+[download]
+hash = '3af01de8605d17619dd7a0d1bf494bdfde2f2fa82409686eb04df8538f79b25c94e78db40a5b64ce9c2c9cc96a754389fcea66b24c4547371850df62a9b58e80'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/1bokaNcj/versions/xfTybkyb/xaerominimap-neoforge-26.2-26.6.3.jar'
+
+[update.modrinth]
+mod-id = '1bokaNcj'
+version = 'xfTybkyb'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'gF3BGWvG'
+type = 'OPTIONAL'

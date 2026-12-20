@@ -1,0 +1,22 @@
+filename = 'jeioptimizations-1.0.5-26.2-neoforge.jar'
+name = 'JEI/EMI Optimizations'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = 'jeioptimizations-1.0.5+26.2-neoforge.jar'
+
+[download]
+hash = 'ef415debc065e6257bd5b6d4578920774558784e'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 10132203
+project-id = 1755877
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'REQUIRED'

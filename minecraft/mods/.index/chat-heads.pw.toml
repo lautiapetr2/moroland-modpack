@@ -1,0 +1,22 @@
+filename = 'chat_heads-1.3.3-neoforge-26.1.jar'
+name = 'Chat Heads'
+side = 'client'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '26.1', '26.1.1', '26.1.2', '26.2' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.3.3'
+
+[download]
+hash = 'e1e01a8b2be0e42135e7a2ed8ffeaa5597d274df87433a9d6a94204d39fcb98f91d78171d98327dae6839dd6483b6dd556d80d33caae71a8758424bf7e2ab93b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Wb5oqrBJ/versions/zgAunpGZ/chat_heads-1.3.3-neoforge-26.1.jar'
+
+[update.modrinth]
+mod-id = 'Wb5oqrBJ'
+version = 'zgAunpGZ'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'
