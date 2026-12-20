@@ -1,10 +1,10 @@
 {
-  "version": "2026.12.20-0304",
+  "version": "2026.12.20-0402",
   "nombre": "Moroland",
-  "fecha": "2026-12-20T06:04:45.394Z",
+  "fecha": "2026-12-20T07:02:29.136Z",
   "minecraft": "26.2",
   "neoForge": "26.2.0.95",
-  "novedades": "Versión Base del Modpack",
+  "novedades": "fix: mods de config ahora disponibles",
   "archivos": [
     {
       "ruta": "config/ad_astra-client.jsonc",
@@ -80,7 +80,7 @@
     },
     {
       "ruta": "config/asyncparticles/asyncparticles-mixin.properties",
-      "sha256": "49c5f003a1719be8a77eaabafbb5181c0b01f830349798698580ee6b8217fbf9",
+      "sha256": "354c2d995b2ce473d328183dcebfb1bbc2bfa2b3fa3c99fa377119e002e6baf4",
       "tamano": 1925,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/config/asyncparticles/asyncparticles-mixin.properties"
     },
@@ -1082,8 +1082,8 @@
     },
     {
       "ruta": "config/fancymenu/customization/moroland/drippy_loading_overlay_layout.txt",
-      "sha256": "a1910cc6f72ceb0fa266fb0e5e83ffdb7f58bde321e9addbd49f1973ab968ed0",
-      "tamano": 41108,
+      "sha256": "95e3edc2d08015a4e4bbe01da1979f31a02f4e8626dc6a13b5f9dc19d700d5e8",
+      "tamano": 41030,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/config/fancymenu/customization/moroland/drippy_loading_overlay_layout.txt"
     },
     {
@@ -1454,7 +1454,7 @@
     },
     {
       "ruta": "config/iris.properties",
-      "sha256": "7499f89c29917dd3a836677a50c44f45aba4539b04581bd8f41369d9a3adae7b",
+      "sha256": "69982438f1180c9ad56dc1a460ac01192e5f3bdb61ce541523c57ff47953018b",
       "tamano": 311,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/config/iris.properties"
     },
@@ -3848,13 +3848,13 @@
     },
     {
       "ruta": "CustomSkinLoader/caches/3cc86edec7b7dffde23ec63ad81f1cca651d51e1",
-      "sha256": "7b4777cbae714ea4813dad23254fce09303dc175e28f379cdf2320e2220f3118",
+      "sha256": "df26576db89d3c42e2c6803a86057efd7353a0128a3a1a96c1a90f8e91b5d32f",
       "tamano": 538,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/caches/3cc86edec7b7dffde23ec63ad81f1cca651d51e1"
     },
     {
       "ruta": "CustomSkinLoader/caches/3cc86edec7b7dffde23ec63ad81f1cca651d51e1.json",
-      "sha256": "7aef67b0a1a8acaae7d05a2a0873cdc5ac2ceffa3ddc76419669c4be4043c6fc",
+      "sha256": "8ef80810f34f15d1b150ee32271f8c18b0457ed8507a475df6864278bc8d9ce7",
       "tamano": 151,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/caches/3cc86edec7b7dffde23ec63ad81f1cca651d51e1.json"
     },
@@ -4010,7 +4010,7 @@
     },
     {
       "ruta": "CustomSkinLoader/caches/5996dac706abe8e6e32f0629cc919fa1352abed8.json",
-      "sha256": "afa42e14bc59dce75a41ecaaae8e5e67060fc3b197429a4ed6a651b6a5594b62",
+      "sha256": "d0b289a0fb5ffc9e64ae2ddc5464fb461d5c23f2b1852aa7738a12d1f3b9abf2",
       "tamano": 122,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/caches/5996dac706abe8e6e32f0629cc919fa1352abed8.json"
     },
@@ -4190,7 +4190,7 @@
     },
     {
       "ruta": "CustomSkinLoader/caches/9627488f335f34a3c1d70b9ce50d8f46e091440f.json",
-      "sha256": "b4c19343301b25b35a3ebec642f6f425b5f7836616310adafc8694612abddff1",
+      "sha256": "aaaaf5b7fa4fbf46d525f259f625fe2d6a0c178d72234ef693a3231408ca1f0b",
       "tamano": 102,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/caches/9627488f335f34a3c1d70b9ce50d8f46e091440f.json"
     },
@@ -4268,7 +4268,7 @@
     },
     {
       "ruta": "CustomSkinLoader/caches/adc57854e33820dabe8bc5900b6298a8e4c1ce79.json",
-      "sha256": "bb918bbb19e262f05e26876bd20ecd28d9beac84b94356ac07039aba98aec384",
+      "sha256": "af207e056ead74c20a92e889a8716a51bc090aef78fdcf8e99e7e893040f186b",
       "tamano": 99,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/caches/adc57854e33820dabe8bc5900b6298a8e4c1ce79.json"
     },
@@ -4490,7 +4490,7 @@
     },
     {
       "ruta": "CustomSkinLoader/Core/CustomSkinLoader-Common.jar",
-      "sha256": "493dff746d5ab0c9728588b46d66a2d7f6d391ad66dcd2196666c0860b72dd0c",
+      "sha256": "9ebcc4ec7142b3f5d3a9fc414eb3978bbd2d921d8f61a29afaeeed27e0f78a29",
       "tamano": 124633,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/Core/CustomSkinLoader-Common.jar"
     },
@@ -4508,8 +4508,8 @@
     },
     {
       "ruta": "CustomSkinLoader/CustomSkinLoader.log",
-      "sha256": "49bcbf3c7f579f7bde4f5d9108a27bde4715d16220b84c1cd5d19e7902f49d9c",
-      "tamano": 533301,
+      "sha256": "9dec4ec52463a7e37a9a9e235d7342e801e8ccbbe8cde20e0b355c56c998692c",
+      "tamano": 16850,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/CustomSkinLoader/CustomSkinLoader.log"
     },
     {
@@ -9386,7 +9386,7 @@
     },
     {
       "ruta": "fancymenu_data/buddy/buddy_leveling_MDUyYzIwNzEtZTJkYS00ZTk5LTg4NTUtYTM5NzMwNzAyZjIxLTE3OTczOTE5MjY0MTg.json",
-      "sha256": "334c968a91796721126c3fbe3c43a1e7664fa21d73316e6dc47c2d491483d575",
+      "sha256": "c4c607b6ec9c14b8a2780813a3c7f7002b8efa1af36b95efe191e0bdd9da0af3",
       "tamano": 1719,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/fancymenu_data/buddy/buddy_leveling_MDUyYzIwNzEtZTJkYS00ZTk5LTg4NTUtYTM5NzMwNzAyZjIxLTE3OTczOTE5MjY0MTg.json"
     },
@@ -9458,14 +9458,14 @@
     },
     {
       "ruta": "fancymenu_data/buddy/buddy_save_MDUyYzIwNzEtZTJkYS00ZTk5LTg4NTUtYTM5NzMwNzAyZjIxLTE3OTczOTE5MjY0MTg.json",
-      "sha256": "000e65e55c960a4adeebac58d315ae1179b934e15e0a5eb583fe07b1e15d5522",
-      "tamano": 394,
+      "sha256": "91a63183b5f29d23e4a1ac75f6c4188c4800225b5f53b9c09a3b8dd93cc9c9a2",
+      "tamano": 395,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/fancymenu_data/buddy/buddy_save_MDUyYzIwNzEtZTJkYS00ZTk5LTg4NTUtYTM5NzMwNzAyZjIxLTE3OTczOTE5MjY0MTg.json"
     },
     {
       "ruta": "fancymenu_data/buddy/buddy_save_NTc4YzAzYjUtMTMzNC00NzA4LTg3N2YtZDM5MmJmYTZmZjM4LTE3OTczOTM2MDcyNTg.json",
-      "sha256": "2b248bd595984d9b24536382d5e7bcd5d2847b618f97403abe72c2559379a8be",
-      "tamano": 381,
+      "sha256": "b9414c96bd6bcb70099e1f2ce3a10f1b5d2e9816249024e1ed9b4b9d478bf703",
+      "tamano": 380,
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/fancymenu_data/buddy/buddy_save_NTc4YzAzYjUtMTMzNC00NzA4LTg3N2YtZDM5MmJmYTZmZjM4LTE3OTczOTM2MDcyNTg.json"
     },
     {
@@ -11185,10 +11185,10 @@
       "url": "https://raw.githubusercontent.com/lautiapetr2/moroland-modpack/main/minecraft/mods/epic-structures-villages-2.0.1.jar"
     },
     {
-      "ruta": "mods/Essential_1-5-3_neoforge_26-2.jar",
+      "ruta": "mods/Essential_1-5-3_neoforge_26-2.jar.disabled",
       "sha256": "cb06439d982404e5afa443f61945bfd8e439b3e2b71c182530a46c84449fee69",
       "tamano": 52906179,
-      "url": "https://github.com/lautiapetr2/moroland-modpack/releases/download/recursos/cb06439d9824-Essential_1-5-3_neoforge_26-2.jar"
+      "url": "https://github.com/lautiapetr2/moroland-modpack/releases/download/recursos/cb06439d9824-Essential_1-5-3_neoforge_26-2.jar.disabled"
     },
     {
       "ruta": "mods/Explorify v1.6.6.mod.jar",

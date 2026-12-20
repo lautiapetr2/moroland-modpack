@@ -1,14 +1,14 @@
 {
-  "level": 17,
-  "experience": 50412,
+  "level": 18,
+  "experience": 55562,
   "achievements": {
     "FIRST_STEPS": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "FRIENDLY_TOUCH": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "CARETAKER": {
       "unlocked": false,
@@ -16,15 +16,15 @@
     },
     "PLAYFUL_FRIEND": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "CLEANUP_CREW": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "BEST_BUDDIES": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "WELL_FED": {
       "unlocked": false,
@@ -40,11 +40,11 @@
     },
     "MARATHON_SESSION": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "MASTER_TRAINER": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "COMPLETION_COLLECTOR": {
       "unlocked": false,
@@ -52,7 +52,7 @@
     },
     "MIDNIGHT_COMPANION": {
       "unlocked": true,
-      "unlockTimestamp": 1797729539861
+      "unlockTimestamp": 1797749010582
     },
     "DESIGN_MARATHON": {
       "unlocked": false,
@@ -76,7 +76,7 @@
     "feedCount": 0,
     "playCount": 9,
     "poopCleanCount": 12,
-    "totalSessionTime": 16716,
+    "totalSessionTime": 16900,
     "layoutCreationCount": 0
   }
 }

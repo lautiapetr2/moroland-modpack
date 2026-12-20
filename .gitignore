@@ -28,7 +28,7 @@ minecraft/justzoom_instance_data/
 
 # Archivos grandes: van a GitHub Releases (ver manifest.json)
 /minecraft/mods/Ancient Artifacts 2 V2.5.5n for 1.21.6-26.2.jar
-/minecraft/mods/Essential_1-5-3_neoforge_26-2.jar
+/minecraft/mods/Essential_1-5-3_neoforge_26-2.jar.disabled
 /minecraft/mods/cyanspeech-runtime-0.1.4-0.1.4.jar
 /minecraft/mods/tacz-1.1.8+neoforge.26.2.R3-hotfix4.jar
 /minecraft/mods/watermedia_binaries-3.0.4.jar
